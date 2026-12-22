@@ -6,4 +6,4 @@ Landing page de vendas do O Dossiê. Site estático, sem etapa de build.
 - `img/`: capas dos produtos.
 - `og.jpg`: imagem exibida ao compartilhar o link.
 
-Publicado em https://odossie.github.io/arquivos/
+Endereço principal: https://arquivos-o-dossie.vercel.app/ (Vercel). Cópia: https://odossie.github.io/arquivos/ (GitHub Pages). Os dois atualizam a cada push na `main`.
