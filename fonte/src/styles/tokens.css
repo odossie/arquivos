@@ -1,0 +1,30 @@
+/* O Dossiê: tokens. Preto puro (o mesmo do fundo do vídeo), tinta quase branca e as cores das capas. */
+:root {
+  --preto: #000;
+  --tinta: #f2f0eb;
+  --tinta-2: #a9a69e;
+  --tinta-3: #8b8984;
+  --linha: rgba(242, 240, 235, 0.22);
+  --linha-forte: rgba(242, 240, 235, 0.55);
+
+  --sol: #cf1a24;          /* Muse e botões gerais */
+  --sobre: #fff;
+  --papel: #e2dbca;        /* Protocolo */
+  --ouro: #d8a034;         /* 10 Leis */
+  --kraft: #c2a06a;        /* Scanner */
+  --sol-forte: #ff5a4f;
+
+  --sans: 'Archivo Variable', 'Archivo', ui-sans-serif, system-ui, sans-serif;
+
+  /* rótulos espaçados em caixa alta (menu, botões, textos do hero) */
+  --f-rotulo: clamp(11px, 0.76vw, 14px);
+  --f-lema: clamp(11px, 0.92vw, 17px);
+  --rastro: 0.2em;
+
+  --gutter: clamp(16px, 4.8vw, 96px);
+  --r-pilula: 999px;
+
+  /* curvas da marca: entrada longa e mansa, saída curta */
+  --entra: cubic-bezier(0.16, 1, 0.3, 1);
+  --sai: cubic-bezier(0.55, 0, 0.75, 0.2);
+}

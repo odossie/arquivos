@@ -1,11 +1,11 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Arquivos O Dossiê</title>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Arquivos O Dossiê</title>
 <meta name="description" content="Quatro arquivos digitais sobre autocontrole, leitura de pessoas e redes sociais. De R$ 9,90 a R$ 27, pagamento único.">
-<meta name="theme-color" content="#0b0909">
+<meta name="theme-color" content="#000000">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="O Dossiê">
 <meta property="og:title" content="Leia o padrão antes que ele decida por você">
@@ -14,117 +14,207 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://arquivos-o-dossie.vercel.app/">
 <meta property="og:url" content="https://arquivos-o-dossie.vercel.app/">
-<meta property="og:image" content="https://arquivos-o-dossie.vercel.app/og.jpg?v=3">
+<meta property="og:image" content="https://arquivos-o-dossie.vercel.app/og.jpg?v=4">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Capas dos quatro arquivos do O Dossiê: 10 Leis, Protocolo Anti-Automático, Scanner da Mentira e Galeria Muse">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23080808'/%3E%3Crect x='7' y='6' width='18' height='20' fill='%23e2dbca'/%3E%3Crect x='7' y='13' width='18' height='6' fill='%23d91c26'/%3E%3C/svg%3E">
-<link rel="preload" as="image" href="img/paa.webp" type="image/webp">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@600&family=Manrope:wght@400..800&display=swap">
-<style>
-:root{color-scheme:dark;--p:#0b0909;--p2:#141110;--tx:#e9e3d6;--mu:#b5ab9d;--fio:rgba(226,219,202,.15);--papel:#e2dbca;--ouro:#d8a034;--kraft:#c2a06a;--verm:#d91c26;--vt:#ff5a4f;--az:var(--ouro);
---a:'Anton',Impact,'Arial Narrow',sans-serif;--c:'Caveat',cursive;--m:'Manrope',system-ui,Arial,sans-serif;--g:clamp(20px,4.4vw,64px);--sec:clamp(84px,10vw,148px);--e:cubic-bezier(.16,1,.3,1)}
-*,*::before,*::after{box-sizing:border-box;min-width:0}[hidden]{display:none!important}html{-webkit-text-size-adjust:100%;scroll-padding-top:76px}
-body{margin:0;background:var(--p);color:var(--tx);font:400 clamp(1rem,.96rem + .2vw,1.08rem)/1.6 var(--m);-webkit-font-smoothing:antialiased;overflow-x:clip;padding-bottom:64px;position:relative}
-h1,h2,h3,h4,p,ul,ol,dl,dd,figure,blockquote{margin:0;padding:0}ul,ol{list-style:none}a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}img{display:block}
-:focus-visible{outline:2px solid var(--ouro);outline-offset:4px}::selection{background:var(--verm);color:#fff}
-.skip{position:fixed;left:12px;top:-80px;z-index:99;background:var(--papel);color:#111;padding:12px 18px}.skip:focus{top:12px}
-.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:52px;padding:12px 24px;background:var(--verm);color:#fff;font-weight:700;font-size:.95rem;line-height:1.25;border-radius:4px;text-align:center;transition:background .25s,color .25s,scale .2s}.btn:hover{background:#f0333c}.btn:active{scale:.97}
-.btn.pap{background:var(--papel);color:#14100c}.btn.our{background:var(--ouro);color:#14100c}.btn.kra{background:var(--kraft);color:#14100c}.btn.pap:hover,.btn.our:hover,.btn.kra:hover{background:#fff}.btn.fan{background:none;box-shadow:inset 0 0 0 1px rgba(226,219,202,.45)}.btn.fan:hover{background:var(--papel);color:#14100c}
-.sec{padding:var(--sec) var(--g) 0}.ind{font-weight:700;font-size:.92rem;color:var(--mu)}.ind b{color:var(--vt);font-weight:800}
-h2{font:400 clamp(3.1rem,7.6vw,7.4rem)/1.2 var(--a);text-transform:uppercase;letter-spacing:-.005em;text-wrap:balance;margin-top:14px}h2 em{font-style:normal;color:var(--vt)}.cab{display:flex;justify-content:space-between;align-items:flex-end;gap:24px 48px;flex-wrap:wrap}.cab>p{max-width:27em;color:var(--mu)}
-.fee{margin-top:12px;font-size:.875rem;line-height:1.5;color:var(--mu)}
-/* nav */
-.nav{position:sticky;top:0;z-index:40;display:flex;align-items:center;gap:28px;height:68px;padding:0 var(--g);background:var(--p);border-bottom:1px solid var(--fio)}.nav .mk{display:flex;align-items:center;gap:12px;font:400 1.35rem/1 var(--a);letter-spacing:.02em;min-height:44px;white-space:nowrap}.nav svg{width:30px;height:30px}.nav nav{display:flex;gap:clamp(16px,2.4vw,34px);margin:auto}.nav nav a{display:flex;align-items:center;min-height:44px;font-size:.95rem;font-weight:600;color:var(--mu);transition:color .2s}.nav nav a:hover,.nav nav a[aria-current]{color:#fff}.nav nav a::before{content:"";width:6px;height:6px;background:var(--verm);margin-right:8px;scale:0;transition:scale .3s var(--e)}.nav nav a[aria-current]::before{scale:1}.nav .btn{min-height:44px;padding:8px 18px;font-size:.9rem}
-/* hero */
-.hero{position:relative;display:grid;grid-template-columns:minmax(0,1fr) clamp(300px,31vw,470px) minmax(0,1fr);gap:0 clamp(20px,2.6vw,44px);padding:8px var(--g) 12px;min-height:min(calc(100svh - 132px),860px);grid-template-rows:auto 1fr auto;overflow:clip;isolation:isolate}
-.word{grid-column:1/-1;grid-row:1;font:400 30vw/1.5 var(--a);white-space:nowrap;text-align:center;user-select:none;-webkit-user-select:none;z-index:-1;height:1.22em;margin-top:-.03em}.word span{display:inline-block;background:linear-gradient(#c9241b 25%,#4d0e0b 92%);-webkit-background-clip:text;background-clip:text;color:transparent}
-.liv{grid-column:2;grid-row:1/3;align-self:end;justify-self:center;position:relative;z-index:1;width:min(100%,49svh);aspect-ratio:916/1300;perspective:1700px;margin-top:34px}.vol{position:absolute;inset:0;transform-style:preserve-3d;transform:rotateX(var(--rx,3deg)) rotateY(var(--ry,-24deg));--d:26px}.vol>*{position:absolute;backface-visibility:hidden}.vol .f{inset:0;transform:translateZ(calc(var(--d)/2))}.vol .f img{width:100%;height:100%;object-fit:cover}.vol .f::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(255,90,60,.2),transparent 34%,transparent 70%,rgba(0,0,0,.38))}.vol .s,.vol .q{top:0;bottom:0;width:var(--d);left:calc(50% - var(--d)/2)}.vol .s{background:#b9b09b;transform:rotateY(-90deg) translateZ(var(--w2,160px))}.vol .q{background:repeating-linear-gradient(90deg,#fff 0 1px,#c9c3b4 1px 3px);transform:rotateY(90deg) translateZ(calc(var(--w2,160px) - 2px))}.liv::after{content:"";position:absolute;left:4%;right:-6%;bottom:-22px;height:46px;background:#000;filter:blur(20px);z-index:-1}
-.esq{grid-column:1;grid-row:2;align-self:end}.mao{font:600 clamp(1.9rem,2.7vw,2.7rem)/1 var(--c);rotate:-4deg;transform-origin:0 100%;color:var(--papel);display:inline-block}
-h1{font:400 clamp(3.4rem,4.7vw,5.2rem)/1.24 var(--a);text-transform:uppercase;color:#fff}h1 i{display:inline-block;width:.15em;height:.15em;background:var(--verm);margin-left:.05em}h1 u{text-decoration:none;white-space:nowrap}h1 small{display:block;font:700 clamp(1.05rem,1.45vw,1.35rem)/1.35 var(--m);letter-spacing:-.01em;text-transform:none;color:var(--vt);margin-top:10px}.esq>p{margin:8px 0 16px;color:var(--mu);max-width:27em}
-.dir{grid-column:3;grid-row:2;align-self:end}.dir>p{display:flex;align-items:center;gap:16px;font-weight:800;font-size:1.1rem;line-height:1.3;margin-bottom:16px}.dir>p::before{content:"✱";display:grid;place-items:center;width:52px;height:52px;flex:none;border:1.5px solid var(--verm);border-radius:50%;color:var(--vt);font-size:1.3rem}.dir li{display:flex;align-items:center;gap:18px;padding:12px 0;border-top:1px solid var(--fio);color:var(--mu);line-height:1.35}.dir b{font:400 clamp(2.4rem,3.4vw,3.4rem)/1.1 var(--a);color:var(--cor);min-width:1.5em}
-.pe{grid-column:1/-1;grid-row:3;margin-top:24px;border-top:1px solid var(--fio);padding-top:12px;display:flex;justify-content:space-between;gap:20px;font-size:.92rem;font-weight:600;color:var(--mu)}.pe a{color:var(--tx);min-height:44px;display:flex;align-items:center;gap:10px}.pe a::before{content:"";border-left:10px solid var(--verm);border-block:6px solid transparent}.pe span{align-self:center}
-/* arquivos */
-.abas{display:flex;gap:8px 30px;flex-wrap:wrap;border-bottom:1px solid var(--fio);margin-top:clamp(28px,3.4vw,48px)}.abas button{min-height:52px;font-weight:700;font-size:.97rem;color:var(--mu);border-bottom:3px solid transparent;margin-bottom:-1px;transition:color .2s,border-color .3s;white-space:nowrap}.abas button:hover{color:#fff}.abas [aria-pressed=true]{color:#fff;border-color:var(--verm)}
-.cards{display:grid;grid-template-columns:1.32fr 1fr 1fr 1fr;gap:clamp(14px,1.5vw,24px);margin-top:28px}.card{--cor:var(--papel);display:flex;flex-direction:column;background:var(--p2);border-top:4px solid var(--cor);transition:opacity .4s}.card.off{opacity:.24}.card figure{position:relative;height:clamp(290px,27vw,410px);overflow:hidden;background:var(--fd,#0a0808);display:grid;place-items:center}.card img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--e)}.card .ct{object-fit:contain;padding:22px}.card:hover img{transform:scale(1.035)}
-.selo{position:absolute;left:0;top:0;background:var(--cor);color:#14100c;font-weight:800;font-size:.875rem;padding:7px 12px}.card>div{padding:20px;display:flex;flex-direction:column;flex:1}.card .no{font:400 2.6rem/1 var(--a);color:var(--cor)}.card h3{font:800 1.28rem/1.22 var(--m);letter-spacing:-.03em;margin-top:8px;color:#fff}.card p{margin-top:8px;font-size:.96rem;line-height:1.5;color:var(--mu)}.card .pr{display:flex;align-items:baseline;gap:6px;margin-top:auto;padding-top:18px;font:400 2.3rem/1.1 var(--a);color:#fff}.card .btn{margin-top:12px}.card .fee{font-size:.875rem}
-.faixa{margin-top:clamp(40px,5vw,72px);display:flex;align-items:center;gap:24px;border-block:1px solid var(--fio)}.faixa>div{overflow:hidden;flex:1;mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}.faixa ul{display:flex;width:max-content;animation:corre 46s linear infinite}.faixa.par ul{animation-play-state:paused}.faixa li{padding:20px 30px;font:400 1.35rem/1.3 var(--a);text-transform:uppercase;white-space:nowrap;color:var(--mu)}.faixa li:nth-child(4n+1){color:var(--papel)}.faixa li:nth-child(4n+2){color:var(--ouro)}.faixa li:nth-child(4n+3){color:var(--kraft)}.faixa li:nth-child(4n){color:var(--vt)}@keyframes corre{to{transform:translateX(-50%)}}.faixa button{width:44px;height:44px;border:1px solid var(--fio);border-radius:50%;flex:none;font-size:.8rem}
-/* comparador */
-.cmp{position:relative;margin-top:clamp(30px,4vw,56px);height:clamp(590px,50vw,690px);overflow:hidden;--x:50%;touch-action:pan-y;user-select:none;-webkit-user-select:none}.cmp>div{position:absolute;inset:0;padding:clamp(20px,3vw,44px);display:flex;flex-direction:column}.cmp .an{background:#191615;color:var(--mu)}.cmp .de{background:var(--papel);color:#14100c;clip-path:inset(0 0 0 var(--x));text-align:right;align-items:flex-end}.cmp h3{font:800 1.05rem/1.3 var(--m)}.cmp .hr{font:400 clamp(4.6rem,13vw,11.5rem)/1.12 var(--a)}.cmp .de .hr{color:var(--verm)}.cmp ol{margin-top:auto;width:46%}.cmp li{display:flex;gap:16px;align-items:baseline;padding:9px 0;border-top:1px solid currentColor;border-color:rgba(140,130,115,.4);line-height:1.35;min-height:43px}.cmp .de li{flex-direction:row-reverse}.cmp time{font-weight:800;font-size:.9rem;color:var(--ouro);flex:none}.cmp .de time{color:#a8121b}
-.cmp>.alca{inset:0 auto 0 var(--x);width:3px;padding:0;margin-left:-1.5px;background:var(--verm);pointer-events:none}.alca::after{content:"‹ ›";position:absolute;top:50%;left:50%;translate:-50% -50%;width:58px;height:58px;border-radius:50%;background:var(--verm);color:#fff;display:grid;place-items:center;font:800 1.2rem/1 var(--m)}.cmp input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0;touch-action:pan-y}.cmp input:focus-visible+.alca::after{outline:3px solid var(--ouro);outline-offset:3px}
-/* amostra */
-.tres{display:grid;grid-template-columns:1.25fr 1fr .82fr;gap:clamp(18px,1.8vw,28px);margin-top:clamp(32px,4vw,60px);align-items:start}.folha{background:var(--papel);color:#14100c;padding:clamp(22px,2.4vw,38px)}.folha small,.caso small{font-weight:700;font-size:.875rem;color:#5b5244}.folha h3,.caso h3{font:400 clamp(2rem,3vw,3rem)/1.12 var(--a);text-transform:uppercase;margin-top:8px}.folha h3{padding-bottom:12px;border-bottom:3px solid #14100c}.folha blockquote{margin:16px 0;font-weight:700;font-size:1.08rem;line-height:1.5}.folha li{padding:10px 0;border-top:1px solid rgba(20,16,12,.2);line-height:1.5}.folha label{display:block;font-weight:800;margin-top:14px;line-height:1.45}.folha textarea{display:block;width:100%;margin:10px 0 8px;min-height:98px;padding:0 12px;border:1px solid #14100c;border-radius:0;background:repeating-linear-gradient(#f4efe3 0 31px,#cfc6b2 31px 32px) local;color:#14100c;font:600 1.45rem/32px var(--c);resize:vertical}.folha textarea::placeholder{color:#6b6151}.folha .btn{margin-top:16px;width:100%}
-.caso{background:#15110b;border-top:4px solid var(--kraft);padding:clamp(20px,2vw,32px)}.caso small{color:var(--kraft)}.caso dl{margin-top:14px}.caso dl div{padding:10px 0;border-top:1px solid var(--fio);line-height:1.5}.caso dt{font-size:.875rem;color:var(--mu)}.caso .btn{width:100%;margin-top:16px}.lei{margin-top:16px;padding-top:14px;border-top:1px solid var(--fio)}.lei h4{font:800 .95rem/1.4 var(--m);color:var(--kraft);margin-bottom:6px}.lei span{line-height:1.7;background:linear-gradient(var(--kraft),var(--kraft)) 0 0/0 100% no-repeat;transition:background-size 1.5s var(--e),color .5s .25s}.js .lei:not(.aberta) span{background-size:100% 100%;color:transparent;user-select:none;-webkit-user-select:none}
-.cit{background:linear-gradient(#8e1a14,#4e0e0b);padding:clamp(22px,2vw,32px);display:flex;flex-direction:column;gap:20px;min-height:380px}.cit::before{content:"“";font:400 6rem/.9 var(--a);height:.55em;color:var(--papel)}.cit blockquote{font:800 clamp(1.4rem,1.8vw,1.75rem)/1.25 var(--m);letter-spacing:-.03em;color:#fff}.cit cite{font:600 2.3rem/1 var(--c);color:var(--papel);rotate:-3deg;margin-top:auto}.cit p{font-size:.95rem;color:#f1dcd2}
-/* 21 dias */
-.duas{display:grid;grid-template-columns:7fr 5fr;gap:clamp(32px,5vw,84px);margin-top:clamp(32px,4vw,60px)}.san details{border-top:1px solid var(--fio)}.san details:last-of-type{border-bottom:1px solid var(--fio)}.san summary{display:flex;align-items:center;gap:22px;min-height:76px;padding:12px 0;cursor:pointer;list-style:none;font-weight:800;font-size:clamp(1.1rem,1.6vw,1.45rem);letter-spacing:-.03em;line-height:1.3}.san summary::-webkit-details-marker{display:none}.san summary b{font:400 1.35rem/1 var(--a);letter-spacing:0;color:var(--mu);min-width:5.4em;transition:color .3s}.san [open] summary b{color:var(--vt)}.san summary::after{content:"+";margin-left:auto;font:400 1.8rem/1 var(--m);color:var(--vt)}.san [open] summary::after{content:"−"}.san details p{padding:0 48px 22px 0;color:var(--mu);max-width:60ch}.fq summary{min-height:66px;font-size:1.06rem;letter-spacing:-.015em}
-.mar h3{font:400 clamp(2rem,3.2vw,3.2rem)/1.12 var(--a);text-transform:uppercase}.mar li{display:flex;gap:18px;align-items:baseline;padding:13px 0;border-top:1px solid var(--fio);color:var(--mu)}.mar ul{margin:18px 0 22px}.mar b{font:400 2.1rem/1.1 var(--a);color:var(--papel);min-width:1.4em}
-/* fim */
-.rep{background:var(--p2);border:1px solid var(--fio);padding:26px;rotate:2.5deg;margin-top:10px;display:grid;gap:14px;justify-items:start}.rep strong{font:400 clamp(2rem,3vw,3rem)/1.1 var(--a);text-transform:uppercase}.rep button{display:inline-flex;align-items:center;gap:14px;font-weight:700;min-height:56px}.rep button::before{content:"▶";width:56px;height:56px;border-radius:50%;background:var(--verm);display:grid;place-items:center;color:#fff;transition:scale .3s var(--e)}.rep button:hover::before{scale:1.08}
-.fim{margin-top:var(--sec);background:linear-gradient(#a81d16,#4d0e0b);padding:clamp(48px,6vw,88px) var(--g)}.fim h2{color:var(--papel);margin:0}.fim p{color:#f6e3d9;margin:16px 0 24px;max-width:32em}.fim .ac{display:flex;gap:12px;flex-wrap:wrap}.fim .btn{background:var(--papel);color:#14100c}.fim .btn:hover{background:#fff}.fim .btn.fan{background:none;color:#fff;box-shadow:inset 0 0 0 1px rgba(255,255,255,.6)}
-footer{display:flex;flex-wrap:wrap;gap:4px 28px;padding:20px var(--g) 28px;font-size:.92rem;color:var(--mu)}footer>*{min-height:44px;display:flex;align-items:center}footer span{margin-right:auto}footer a:hover{color:#fff}
-/* barra e montagem */
-.barra{position:fixed;left:0;right:0;bottom:0;z-index:45;height:60px;display:flex;align-items:center;gap:18px;padding:0 var(--g);background:#0f0c0b;border-top:1px solid var(--fio);font-size:.9rem;font-weight:600}.av{display:flex}.av i{width:24px;height:24px;border-radius:50%;border:2px solid #0f0c0b;margin-left:-7px}.av i:first-child{margin:0}.barra progress{appearance:none;-webkit-appearance:none;width:clamp(80px,13vw,190px);height:4px;border:0;background:rgba(226,219,202,.18)}.barra progress::-webkit-progress-bar{background:rgba(226,219,202,.18)}.barra progress::-webkit-progress-value{background:var(--ouro)}.barra progress::-moz-progress-bar{background:var(--ouro)}.barra button{min-height:44px;padding:0 10px;color:var(--mu)}.barra button:hover{color:#fff}.barra .bb{margin-left:auto;display:flex;align-items:center;gap:6px}.barra .btn{min-height:44px;padding:6px 18px;color:#14100c;font-size:.9rem;margin-left:8px}
-#pal{position:absolute;left:0;top:0;width:100%;height:0;z-index:39;pointer-events:none;overflow:clip visible}.cur{position:absolute;left:0;top:0;will-change:transform;transition:opacity .4s}.cur svg{width:20px;height:22px;display:block}.cur span{position:absolute;left:15px;top:18px;font:700 12px/1 var(--m);padding:5px 8px;border-radius:3px;white-space:nowrap;color:#14100c}.cx{position:absolute;left:0;top:0;border:1.5px solid var(--ouro);background:rgba(226,219,202,.07)}.cx::before{content:"";position:absolute;inset:-4px;background:linear-gradient(#fff,#fff) 0 0/7px 7px,linear-gradient(#fff,#fff) 100% 0/7px 7px,linear-gradient(#fff,#fff) 0 100%/7px 7px,linear-gradient(#fff,#fff) 100% 100%/7px 7px;background-repeat:no-repeat}.cx b{position:absolute;left:50%;top:100%;translate:-50% 9px;font:700 12px/1 var(--m);background:var(--ouro);color:#14100c;padding:4px 7px;border-radius:3px;white-space:nowrap}.gu{position:absolute;background:var(--vt)}
-#sim{position:fixed;left:50%;top:50%;translate:-50% -50%;width:84px;height:84px;z-index:44;transition:opacity .35s,scale .5s var(--e);pointer-events:none;opacity:0;scale:.6}.abre #sim{opacity:1;scale:1}
-.mon [data-m]:not(.ok){opacity:0}.mon [data-m].ok{animation:ent .5s var(--e) both}.mon [data-m=t].ok{animation:dig .55s steps(22) both}.mon [data-m=i].ok{animation:foto 1.1s ease both}.mon [data-m=n].ok{animation:none}.mon [data-m=n].ok span{animation:neon .55s steps(1) both;animation-delay:calc(var(--i)*45ms)}@keyframes ent{from{opacity:0;clip-path:inset(0 0 100% 0)}to{opacity:1;clip-path:inset(0 0 -20% 0)}}@keyframes dig{from{clip-path:inset(-10% 100% -20% 0)}to{clip-path:inset(-10% -5% -20% 0)}}@keyframes foto{0%{opacity:0;filter:grayscale(1) contrast(1.2)}40%{opacity:1;filter:grayscale(1)}to{opacity:1;filter:none}}@keyframes neon{0%{opacity:0}20%{opacity:.9}35%{opacity:.15}60%{opacity:1}72%{opacity:.4}100%{opacity:1}}.mon .fx{animation:none!important;opacity:1!important}.mon .fx span{animation:none!important}
-@media(max-width:1080px){.cards{grid-template-columns:1fr 1fr}.tres{grid-template-columns:1fr 1fr}.cit{grid-column:1/-1;min-height:0}.nav nav{display:none}.nav .btn{margin-left:auto}}
-@media(max-width:760px){.hero{display:flex;flex-direction:column;min-height:0;padding-top:12px}.liv{align-self:center;width:min(50vw,215px);margin:-23vw 0 22px}.dir{align-self:stretch;margin-top:32px}.esq{align-self:stretch}.esq .btn{width:100%}h1{font-size:clamp(3.1rem,15.5vw,5rem)}h2{font-size:clamp(2.8rem,14vw,4.6rem)}.pe span{display:none}
-.abas button{flex:none}.abas{flex-wrap:nowrap;overflow-x:auto;gap:24px;margin-inline:calc(var(--g)*-1);padding-inline:var(--g);scrollbar-width:none}.cards{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(var(--g)*-1);padding-inline:var(--g);scroll-padding-inline:var(--g);scrollbar-width:none}.card{flex:0 0 82%;scroll-snap-align:start}.card figure{height:300px}
-.cmp{height:680px}.cmp ol{width:47%}.cmp li{flex-direction:column;gap:0;padding:6px 0;font-size:.875rem;height:75px}.cmp .de li{flex-direction:column;align-items:flex-end}.cmp h3{max-width:8em}.cmp .hr{font-size:3.5rem}.tres,.duas{grid-template-columns:1fr}.san summary{gap:12px}.san summary b{min-width:4.9em;font-size:1.1rem}.san details p{padding-right:0}.barra .so,.barra progress,.av{display:none}.barra{height:64px;font-size:.95rem;font-weight:800;padding-inline:var(--g)}.barra .bb{flex:none}.barra .btn{margin:0}.rep{rotate:1deg}footer span{width:100%}}
-@media(min-width:761px){.barra .sm{display:none}}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.faixa ul{width:auto;flex-wrap:wrap}.faixa li[aria-hidden],.faixa button{display:none}}
-</style>
-<script>/* SEM_AGENTES = true abre a página já montada, sem cursores */
-var SEM_AGENTES=false;(function(h){h.classList.add('js');var v;try{v=sessionStorage.getItem('od_montou')}catch(e){}if(!SEM_AGENTES&&!v&&!/[?&]pronto/.test(location.search)&&!matchMedia('(prefers-reduced-motion:reduce)').matches)h.classList.add('mon')})(document.documentElement)</script>
+    <!-- no dev do Vite o CSS entra pelo JS: o body espera escondido até src/estilo.js (ou 6 s; sem JS, o <noscript>) -->
+    <style>html{--lightningcss-light: ;--lightningcss-dark:initial;color-scheme:dark;background:#000}html:not(.com-estilo) body{visibility:hidden;animation:0s 6s forwards mostra}@keyframes mostra{to{visibility:visible}}html:not(.assentou) *,html:not(.assentou) :before,html:not(.assentou) :after{transition:none!important}</style>
+    <noscript><style>.hero__filme{background:url(./img/hero.jpg) 50%/cover}.titulo{font-size:8vw!important}.hero__video,.hero__quadro,.palco .sabores{display:none}.palco{height:auto!important}.caso__leitura{grid-template-rows:1fr!important}.achado__item[hidden]{display:grid!important}body{animation:none;visibility:visible!important}</style></noscript>
+    <script>document.documentElement.classList.add('js'); if (matchMedia('(hover: none)').matches) document.documentElement.classList.add('toque');</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "name": "O Dossiê", "sameAs": ["https://www.instagram.com/o_dossie_/"]}, {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "Product", "name": "Protocolo Anti-Automático", "brand": {"@type": "Brand", "name": "O Dossiê"}, "offers": {"@type": "Offer", "price": "27.00", "priceCurrency": "BRL", "availability": "https://schema.org/InStock", "url": "https://pay.cakto.com.br/7u4fyv6_851435"}}}, {"@type": "ListItem", "position": 2, "item": {"@type": "Product", "name": "10 Leis do Controle Absoluto", "brand": {"@type": "Brand", "name": "O Dossiê"}, "offers": {"@type": "Offer", "price": "9.90", "priceCurrency": "BRL", "availability": "https://schema.org/InStock", "url": "https://pay.cakto.com.br/ifmfogq_858106"}}}, {"@type": "ListItem", "position": 3, "item": {"@type": "Product", "name": "Scanner da Mentira", "brand": {"@type": "Brand", "name": "O Dossiê"}, "offers": {"@type": "Offer", "price": "27.00", "priceCurrency": "BRL", "availability": "https://schema.org/InStock", "url": "https://pay.cakto.com.br/34xqhg3_947319"}}}, {"@type": "ListItem", "position": 4, "item": {"@type": "Product", "name": "Galeria de Comandos Muse", "brand": {"@type": "Brand", "name": "O Dossiê"}, "offers": {"@type": "Offer", "price": "27.00", "priceCurrency": "BRL", "availability": "https://schema.org/InStock", "url": "https://pay.cakto.com.br/ckboihe_1424693"}}}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Como recebo o arquivo?", "acceptedAnswer": {"@type": "Answer", "text": "O pagamento é processado pela Cakto. Depois da confirmação, o acesso chega no e-mail que você informou na compra. Confira o endereço antes de finalizar."}}, {"@type": "Question", "name": "O valor final é o mesmo da página?", "acceptedAnswer": {"@type": "Answer", "text": "A Cakto soma uma taxa de serviço de R$ 0,99 no checkout. Um arquivo de R$ 27, por exemplo, fica em R$ 27,99. O total aparece antes de você pagar."}}, {"@type": "Question", "name": "Posso comprar só as 10 Leis?", "acceptedAnswer": {"@type": "Answer", "text": "Pode, mas elas foram escritas para acompanhar o Protocolo Anti-Automático. Se você ainda não tem o protocolo, comece por ele."}}, {"@type": "Question", "name": "É assinatura?", "acceptedAnswer": {"@type": "Answer", "text": "Não. Cada arquivo tem pagamento único. Você compra só o que quiser abrir."}}, {"@type": "Question", "name": "E se não servir para mim?", "acceptedAnswer": {"@type": "Answer", "text": "Você tem 7 dias para desistir e pedir o valor de volta. É o prazo que o Código de Defesa do Consumidor (art. 49) prevê para compras feitas pela internet."}}, {"@type": "Question", "name": "Dá para ter certeza de que alguém está mentindo?", "acceptedAnswer": {"@type": "Answer", "text": "Não. Nenhum sinal isolado prova uma mentira. Use a leitura para perguntar melhor e conferir fatos, nunca para acusar."}}, {"@type": "Question", "name": "Preciso ter o Muse para usar a Galeria?", "acceptedAnswer": {"@type": "Answer", "text": "Os comandos foram escritos para o Muse, o agente de IA da Meta. Se ele ainda não aparece na sua conta, você pode adaptá-los para outro assistente que tenha memória e agendamento."}}, {"@type": "Question", "name": "O Protocolo substitui terapia?", "acceptedAnswer": {"@type": "Answer", "text": "Não. É material de desenvolvimento pessoal. Não é tratamento e não substitui acompanhamento profissional."}}]}]}</script>
-</head>
-<body>
-<a class="skip" href="#arquivos">Ir para os arquivos</a>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="mk" viewBox="0 0 40 40"><rect width="40" height="40" rx="7" fill="#1a1513"/><path d="M9 8h9v24H9z" fill="#d91c26"/><path d="M20 8h4c5 0 8 5 8 12s-3 12-8 12h-4z" fill="#e2dbca"/><path d="M6 18h28v4H6z" fill="#1a1513"/></symbol></svg>
-<div id="topo"></div>
-<header class="nav"><a class="mk" href="#topo" aria-label="O Dossiê, início"><svg aria-hidden="true"><use href="#mk"/></svg>O DOSSIÊ</a><nav aria-label="Principal"><a href="#arquivos">Arquivos</a><a href="#amostra">Amostra</a><a href="#protocolo">21 dias</a><a href="#duvidas">Dúvidas</a></nav><a class="btn" href="#indicacao">Escolher arquivo</a></header>
-<main>
-<section class="hero" data-s aria-label="Apresentação">
- <div class="word" aria-hidden="true" data-m="n"><span style="--i:0">D</span><span style="--i:1">O</span><span style="--i:2">S</span><span style="--i:3">S</span><span style="--i:4">I</span><span style="--i:5">Ê</span></div>
- <div class="liv" aria-hidden="true" data-m="i" data-x="70" data-y="-26"><div class="vol"><div class="f"><img src="img/paa.webp" width="916" height="1300" alt="" fetchpriority="high"></div><div class="s"></div><div class="q"></div></div></div>
- <div class="esq"><span class="mao" data-m="t">Antes de decidir,</span><h1 data-m="b">Leia o <u>padrão<i></i></u><small>antes que ele decida por você.</small></h1><p data-m="t">Quatro arquivos sobre autocontrole, leitura de pessoas e redes sociais. De R$&nbsp;9,90 a R$&nbsp;27.</p><a class="btn" href="#indicacao" data-m="b">Descobrir qual abrir</a></div>
- <div class="dir"><p data-m="t">Um padrão por vez.<br>Uma ficha por dia.</p><ul><li data-m="b" style="--cor:var(--papel)"><b>21</b>fichas no Protocolo, uma por dia</li><li data-m="b" data-d style="--cor:var(--kraft)"><b>8</b>arquivos interativos no Scanner</li><li data-m="b" data-d style="--cor:var(--vt)"><b>41</b>comandos na Galeria Muse</li></ul></div>
- <div class="pe" data-m="b"><a href="#amostra">Ler a primeira ficha grátis</a><span>Pagamento único · 7 dias para desistir</span></div>
+    <script type="module" crossorigin src="./assets/index-C0bCShAg.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Dneum7ja.css">
+  </head>
+  <body>
+    <a class="pula" href="#arquivos">Ir para os arquivos</a>
+    <div class="barra" data-barra aria-hidden="true"><i></i></div>
+    <header class="nav" data-nav>
+  <a class="nav__marca" href="#inicio" aria-label="O Dossiê, voltar ao início"><i class="sol" aria-hidden="true"></i><span>O Dossiê</span></a>
+  <nav class="nav__links" aria-label="Seções"><a class="link" href="#sabores"><span>Arquivos</span></a><a class="link" href="#amostra"><span>Amostra</span></a><a class="link" href="#protocolo"><span>21 dias</span></a><a class="link" href="#duvidas"><span>Dúvidas</span></a></nav>
+  <div class="nav__acoes">
+    <a class="botao botao--cheio" href="#indicacao"><i aria-hidden="true"></i><span>Escolher</span></a>
+    <button class="nav__abre" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu"><i></i><i></i></button>
+  </div>
+</header>
+<div class="menu" id="menu" data-menu hidden>
+  <nav class="menu__links" aria-label="Menu"><a href="#sabores"><span>Arquivos</span></a><a href="#amostra"><span>Amostra</span></a><a href="#protocolo"><span>21 dias</span></a><a href="#duvidas"><span>Dúvidas</span></a></nav>
+  <a class="botao botao--cheio" href="#indicacao"><i aria-hidden="true"></i><span>Descobrir qual abrir</span></a>
+</div>
+
+    <main>
+      <!-- palco: a abertura (as folhas viram o Protocolo) toca uma vez e para no último quadro, que é o hero. Rolando, os
+     outros três arquivos nascem quadro a quadro; os textos entram e saem por marcos, por tempo. -->
+<section class="palco" id="inicio" data-palco>
+  <div class="hero" data-hero data-estado="hero">
+    <div class="hero__filme" aria-hidden="true">
+      <img class="hero__quadro" data-quadro alt="" width="1920" height="1080" decoding="async" />
+      <video class="hero__video" data-video muted playsinline preload="auto" disablepictureinpicture></video>
+      <div class="hero__largo" data-largo>
+        <img class="hero__sabores-quadro" data-sabores-quadro alt="" width="1920" height="1080" decoding="async" />
+        <canvas class="hero__sabores" data-sabores-tela></canvas>
+      </div>
+    </div>
+    <h1 class="titulo" aria-label="Leia o padrão antes que ele decida por você">
+      <span class="metade metade--esq" aria-hidden="true"><span data-entra="titulo">Leia o</span></span>
+      <span class="metade metade--dir" aria-hidden="true"><span data-entra="titulo">padrão</span></span>
+    </h1>
+    <p class="hero__lema"><i class="fio" data-entra="fio" aria-hidden="true"></i><span class="linhas"><span class="linha"><span data-entra="linha">Antes que ele</span></span><span class="linha"><span data-entra="linha">decida por você</span></span></span></p>
+    <div class="hero__lado">
+      <p class="linhas hero__apoio"><span class="linha"><span data-entra="linha">Quatro arquivos digitais.</span></span><span class="linha"><span data-entra="linha">De R$&nbsp;9,90 a R$&nbsp;27.</span></span><span class="linha"><span data-entra="linha">Pagamento único.</span></span></p>
+      <a class="botao botao--cheio" href="#indicacao" data-entra="botao"><i aria-hidden="true"></i><span>Qual abrir</span></a>
+    </div>
+    <div class="sabores" id="sabores" data-sabores role="group" aria-label="Os quatro arquivos">
+      <div class="sabores__veus" aria-hidden="true"><i class="sabores__veu v-paa" data-veu="paa"></i><i class="sabores__veu v-leis" data-veu="leis"></i><i class="sabores__veu v-scan" data-veu="scan"></i><i class="sabores__veu v-muse" data-veu="muse"></i></div>
+      <a class="lata v-paa" href="#a-paa" data-sabor="paa"><span class="lata__nome linha"><span data-entra-sabores>Protocolo</span></span><span class="lata__estilo linha"><span data-entra-sabores>21 fichas<i> · </i><b>R$&nbsp;27</b></span></span></a><a class="lata v-leis" href="#a-leis" data-sabor="leis"><span class="lata__nome linha"><span data-entra-sabores>10 Leis</span></span><span class="lata__estilo linha"><span data-entra-sabores>Complemento<i> · </i><b>R$&nbsp;9,90</b></span></span></a><a class="lata v-scan" href="#a-scan" data-sabor="scan"><span class="lata__nome linha"><span data-entra-sabores>Scanner</span></span><span class="lata__estilo linha"><span data-entra-sabores>8 arquivos<i> · </i><b>R$&nbsp;27</b></span></span></a><a class="lata v-muse" href="#a-muse" data-sabor="muse"><span class="lata__nome linha"><span data-entra-sabores>Muse</span></span><span class="lata__estilo linha"><span data-entra-sabores>41 comandos<i> · </i><b>R$&nbsp;27</b></span></span></a>
+      <p class="hero__lema sabores__lema"><span class="linhas"><span class="linha"><span data-entra-sabores>Quatro arquivos.</span></span><span class="linha"><span data-entra-sabores>Abra um por vez.</span></span></span></p>
+      <div class="hero__lado sabores__lado">
+        <a class="seta" href="#arquivos" data-sabores-seta aria-label="Conheça cada arquivo">
+          <span class="seta__circulo" aria-hidden="true"><svg class="seta__anel" viewBox="0 0 76 76"><circle cx="38" cy="38" r="37" pathLength="1000" /></svg><i class="seta__sol"></i><svg class="seta__ponta" viewBox="0 0 18 12"><path d="M0 6h16M11 1l5 5-5 5" /></svg></span>
+          <span class="linhas"><span class="linha"><span data-entra-sabores>Conheça</span></span><span class="linha"><span data-entra-sabores>cada arquivo</span></span></span>
+        </a>
+      </div>
+    </div>
+  </div>
 </section>
 
-<section class="sec" id="arquivos" data-s><p class="ind" data-m="t"><b>01</b> / Catálogo</p><div class="cab"><h2 data-m="b" data-x="-46" data-y="18">Escolha o que<br>abrir primeiro.</h2><p data-m="t">Toque na frase que você já disse ou pensou. O arquivo certo fica aceso.</p></div>
- <div class="abas" id="indicacao" role="group" aria-label="Frase que descreve você" data-m="b"><button type="button" aria-pressed="true" data-k="">Todos</button><button type="button" aria-pressed="false" data-k="paa">Só não começo</button><button type="button" aria-pressed="false" data-k="leis">Largo no meio</button><button type="button" aria-pressed="false" data-k="scan">A versão dele muda</button><button type="button" aria-pressed="false" data-k="muse">A IA me dá legenda genérica</button></div>
- <div class="cards">
- <article class="card" id="a-paa" data-m="b" style="--fd:#241f1a"><figure><span class="selo">Comece por aqui</span><img class="ct" src="img/paa.webp" width="916" height="1300" loading="lazy" decoding="async" alt="Capa do Protocolo Anti-Automático: folha de dossiê datilografada com carimbo de confidencial"></figure><div><span class="no" aria-hidden="true">01</span><h3>Protocolo Anti-Automático</h3><p>21 dias de intervenção no ciclo que decide antes de você. Uma ficha por dia, com ordem definida. PDF de 70 páginas.</p><p class="pr">R$&nbsp;27</p><a class="btn pap" data-p="paa" href="https://pay.cakto.com.br/7u4fyv6_851435">Abrir o protocolo</a><p class="fee">Pagamento único · 7 dias para desistir · taxa de R$&nbsp;0,99 no checkout</p></div></article>
- <article class="card" id="a-leis" data-m="b" data-d style="--cor:var(--ouro)"><figure><img class="ct" src="img/leis.webp" width="800" height="1200" loading="lazy" decoding="async" alt="Capa de 10 Leis do Controle Absoluto, com um leão e o rosto de um homem"></figure><div><span class="no" aria-hidden="true">02</span><h3>10 Leis do Controle Absoluto</h3><p>Complemento do Protocolo. Cada lei traz a regra, o erro comum e como aplicá-la nos 21 dias.</p><p class="pr">R$&nbsp;9,90</p><a class="btn our" data-p="leis" href="https://pay.cakto.com.br/ifmfogq_858106">Ler as 10 leis</a><p class="fee">Pagamento único · 7 dias para desistir · taxa de R$&nbsp;0,99 no checkout</p></div></article>
- <article class="card" id="a-scan" data-m="b" data-d style="--cor:var(--kraft)"><figure><img src="img/scan.webp" width="1500" height="1000" loading="lazy" decoding="async" style="object-position:46% 50%" alt="Livro Scanner da Mentira, preto, com etiqueta de arquivo confidencial"></figure><div><span class="no" aria-hidden="true">03</span><h3>Scanner da Mentira</h3><p>Oito arquivos interativos para investigar uma história que não fecha, com casos simulados e exercícios.</p><p class="pr">R$&nbsp;27</p><a class="btn kra" data-p="scan" href="https://pay.cakto.com.br/34xqhg3_947319">Abrir o Scanner</a><p class="fee">Pagamento único · 7 dias para desistir · taxa de R$&nbsp;0,99 no checkout</p></div></article>
- <article class="card" id="a-muse" data-m="b" data-d style="--cor:#e8313a"><figure><img class="ct" style="padding:0" src="img/muse.webp" width="1200" height="1000" loading="lazy" decoding="async" alt="Arte da Galeria de Comandos Muse: 41 comandos em 3 níveis de operação"></figure><div><span class="no" aria-hidden="true">04</span><h3>Galeria de Comandos Muse</h3><p>41 comandos de IA em três níveis para roteiros, carrosséis, legendas, captação e análise.</p><p class="pr">R$&nbsp;27</p><a class="btn" data-p="muse" href="https://pay.cakto.com.br/ckboihe_1424693">Pegar os comandos</a><p class="fee">Pagamento único · 7 dias para desistir · taxa de R$&nbsp;0,99 no checkout</p></div></article></div>
- <div class="faixa" data-m="b"><div><ul><li>21 fichas</li><li>10 leis</li><li>Linha de base</li><li>41 comandos</li><li>Índice de Automatismo</li><li>Silêncio Estratégico</li><li>Casos simulados</li><li>Roteiros e legendas</li><li>Procedimento de Interrupção</li><li>Foco Direcional</li><li>Checklist por etapa</li><li>Três níveis</li><li aria-hidden="true">21 fichas</li><li aria-hidden="true">10 leis</li><li aria-hidden="true">Linha de base</li><li aria-hidden="true">41 comandos</li><li aria-hidden="true">Índice de Automatismo</li><li aria-hidden="true">Silêncio Estratégico</li><li aria-hidden="true">Casos simulados</li><li aria-hidden="true">Roteiros e legendas</li><li aria-hidden="true">Procedimento de Interrupção</li><li aria-hidden="true">Foco Direcional</li><li aria-hidden="true">Checklist por etapa</li><li aria-hidden="true">Três níveis</li></ul></div><button type="button" id="pausa" aria-label="Pausar a faixa" aria-pressed="false">❚❚</button></div></section>
+      <!-- cada arquivo no mundo da própria capa; a foto anda com a rolagem, o texto entra por marco -->
+<section class="detalhe" id="arquivos" aria-label="Os arquivos">
+  <article class="sabor cor-paa" id="a-paa" data-revela-grupo>
+    <figure class="sabor__foto" aria-hidden="true"><img src="./img/mundo-paa.webp" alt="" width="1920" height="1080" loading="lazy" decoding="async" data-paralaxe /></figure>
+    <div class="sabor__texto">
+      <p class="sabor__estilo linha"><span data-revela>Protocolo Anti-Automático</span></p>
+      <p class="sabor__frase linhas"><span class="linha"><span data-revela>21 dias de intervenção no ciclo</span></span><span class="linha"><span data-revela>que decide antes de você.</span></span></p>
+    </div>
+    <div class="sabor__ficha">
+      <p class="linha"><span data-revela>21 fichas · 70 páginas em PDF</span></p>
+      <p class="sabor__preco linha"><span data-revela>R$&nbsp;27</span></p>
+      <a class="botao botao--cheio" data-p="paa" href="https://pay.cakto.com.br/7u4fyv6_851435" data-revela-botao><i aria-hidden="true"></i><span>Abrir o protocolo</span></a>
+      <p class="sabor__taxa linha"><span data-revela>Pagamento único + R$&nbsp;0,99 de taxa no checkout</span></p>
+    </div>
+    <h2 class="sabor__nome" aria-label="Protocolo Anti-Automático"><span class="linha" aria-hidden="true"><span data-revela>Protocolo</span></span></h2>
+  </article>
+  <article class="sabor cor-leis" id="a-leis" data-revela-grupo>
+    <figure class="sabor__foto" aria-hidden="true"><img src="./img/mundo-leis.webp" alt="" width="1920" height="1080" loading="lazy" decoding="async" data-paralaxe /></figure>
+    <div class="sabor__texto">
+      <p class="sabor__estilo linha"><span data-revela>10 Leis do Controle Absoluto</span></p>
+      <p class="sabor__frase linhas"><span class="linha"><span data-revela>A regra, o erro comum e como</span></span><span class="linha"><span data-revela>aplicá-la nos 21 dias do Protocolo.</span></span></p>
+    </div>
+    <div class="sabor__ficha">
+      <p class="linha"><span data-revela>10 leis · complemento do Protocolo</span></p>
+      <p class="sabor__preco linha"><span data-revela>R$&nbsp;9,90</span></p>
+      <a class="botao botao--cheio" data-p="leis" href="https://pay.cakto.com.br/ifmfogq_858106" data-revela-botao><i aria-hidden="true"></i><span>Ler as 10 leis</span></a>
+      <p class="sabor__taxa linha"><span data-revela>Pagamento único + R$&nbsp;0,99 de taxa no checkout</span></p>
+    </div>
+    <h2 class="sabor__nome" aria-label="10 Leis do Controle Absoluto"><span class="linha" aria-hidden="true"><span data-revela>10 Leis</span></span></h2>
+  </article>
+  <article class="sabor cor-scan" id="a-scan" data-revela-grupo>
+    <figure class="sabor__foto" aria-hidden="true"><img src="./img/mundo-scan.webp" alt="" width="1920" height="1080" loading="lazy" decoding="async" data-paralaxe /></figure>
+    <div class="sabor__texto">
+      <p class="sabor__estilo linha"><span data-revela>Scanner da Mentira</span></p>
+      <p class="sabor__frase linhas"><span class="linha"><span data-revela>Oito arquivos interativos para</span></span><span class="linha"><span data-revela>investigar uma história que não fecha.</span></span></p>
+    </div>
+    <div class="sabor__ficha">
+      <p class="linha"><span data-revela>8 arquivos · casos simulados</span></p>
+      <p class="sabor__preco linha"><span data-revela>R$&nbsp;27</span></p>
+      <a class="botao botao--cheio" data-p="scan" href="https://pay.cakto.com.br/34xqhg3_947319" data-revela-botao><i aria-hidden="true"></i><span>Abrir o Scanner</span></a>
+      <p class="sabor__taxa linha"><span data-revela>Pagamento único + R$&nbsp;0,99 de taxa no checkout</span></p>
+    </div>
+    <h2 class="sabor__nome" aria-label="Scanner da Mentira"><span class="linha" aria-hidden="true"><span data-revela>Scanner</span></span></h2>
+  </article>
+  <article class="sabor cor-muse" id="a-muse" data-revela-grupo>
+    <figure class="sabor__foto" aria-hidden="true"><img src="./img/mundo-muse.webp" alt="" width="1920" height="1080" loading="lazy" decoding="async" data-paralaxe /></figure>
+    <div class="sabor__texto">
+      <p class="sabor__estilo linha"><span data-revela>Galeria de Comandos Muse</span></p>
+      <p class="sabor__frase linhas"><span class="linha"><span data-revela>Comandos de IA para roteiros,</span></span><span class="linha"><span data-revela>carrosséis, legendas e captação.</span></span></p>
+    </div>
+    <div class="sabor__ficha">
+      <p class="linha"><span data-revela>41 comandos · 3 níveis</span></p>
+      <p class="sabor__preco linha"><span data-revela>R$&nbsp;27</span></p>
+      <a class="botao botao--cheio" data-p="muse" href="https://pay.cakto.com.br/ckboihe_1424693" data-revela-botao><i aria-hidden="true"></i><span>Pegar os comandos</span></a>
+      <p class="sabor__taxa linha"><span data-revela>Pagamento único + R$&nbsp;0,99 de taxa no checkout</span></p>
+    </div>
+    <h2 class="sabor__nome" aria-label="Galeria de Comandos Muse"><span class="linha" aria-hidden="true"><span data-revela>Muse</span></span></h2>
+  </article>
+</section>
 
-<section class="sec" id="padrao" data-s><p class="ind" data-m="t">O mesmo dia, duas versões</p><div class="cab"><h2 data-m="b">Do automático.<br><em>À ficha.</em></h2><p data-m="t">Arraste a alça. À esquerda, o dia que as desculpas decidiram. À direita, o mesmo dia com uma ordem escrita.</p></div>
- <div class="cmp" data-m="i" data-x="0" data-y="44"><div class="an"><h3>No automático</h3><div class="hr" aria-hidden="true">23:47</div><ol><li><time>06:30</time>Hoje eu começo.</li><li><time>07:10</time>Só vou ver uma mensagem.</li><li><time>09:12</time>Depois do café.</li><li><time>13:40</time>À tarde rende mais.</li><li><time>18:05</time>O dia foi cheio demais.</li><li><time>21:30</time>Vou salvar este vídeo.</li><li><time>23:47</time>Amanhã eu começo.</li></ol></div><div class="de"><h3>Com a ficha</h3><div class="hr" aria-hidden="true">23:47</div><ol><li><time>06:30</time>Abro a ficha do dia.</li><li><time>07:10</time>Conto três segundos antes de abrir.</li><li><time>09:12</time>25 minutos, uma tarefa, sem celular.</li><li><time>13:40</time>Perdi o foco. Registro o motivo.</li><li><time>18:05</time>Anoto onde a pausa falhou.</li><li><time>21:30</time>Três segundos antes de salvar.</li><li><time>23:47</time>Marco na ficha: executado ou não.</li></ol></div><input type="range" min="0" max="100" value="50" aria-label="Comparar o dia no automático com o dia com a ficha"><div class="alca" aria-hidden="true"></div></div><p class="fee">Exemplo ilustrativo, com ações dos Registros 08 e 09 do protocolo.</p></section>
+      <section class="historia" id="padrao" aria-label="O que é um arquivo do Dossiê">
+  <div class="historia__frase" data-revela-grupo data-acende><blockquote class="linhas"><span class="linha"><span data-revela>Este não é um</span></span><span class="linha"><span data-revela>documento que se lê.</span></span><span class="linha"><span data-revela>É um processo</span></span><span class="linha"><span data-revela>que se abre.</span></span></blockquote></div>
+  <figure class="historia__foto" data-revela-grupo>
+    <div class="historia__moldura" aria-hidden="true"><img src="./img/historia.webp" alt="" width="1920" height="1080" loading="lazy" decoding="async" data-paralaxe /></div>
+    <figcaption class="linhas"><span class="linha"><span data-revela>Da folha de rosto</span></span><span class="linha"><span data-revela>do Protocolo Anti-Automático</span></span></figcaption>
+  </figure>
+</section>
 
-<section class="sec" id="amostra" data-s><p class="ind" data-m="t"><b>02</b> / Amostra</p><div class="cab"><h2 data-m="b">Abra antes<br>de comprar.</h2><p data-m="t">A primeira ficha do Protocolo e o primeiro caso do Scanner, com o texto que está nos arquivos.</p></div>
- <div class="tres"><article class="folha" data-m="b"><small>Registro operacional nº 01</small><h3>A máquina</h3><blockquote>“O sujeito não está no controle. A máquina está.”</blockquote><ul><li>Quantas ocorrências de ação por impulso, sem decisão consciente, hoje?</li><li>Qual foi o primeiro comportamento automático da manhã?</li><li>Existe horário do dia em que o automatismo é mais intenso?</li><li><b>Ordem de campo:</b> observar, sem julgamento, todo comportamento automático ao longo do dia. Ao final, registrar os três mais recorrentes.</li></ul><label for="obs">Qual foi o automatismo mais recorrente hoje — e o que o ativou?</label><textarea id="obs" rows="3" placeholder="Escreva aqui" autocomplete="off"></textarea><small>O que você escrever fica só nesta tela. Nada é salvo nem enviado.</small><a class="btn" data-p="paa" href="https://pay.cakto.com.br/7u4fyv6_851435">Abrir as 21 fichas, R$&nbsp;27</a></article>
- <article class="caso" data-m="b"><small>Scanner da Mentira, caso simulado 01</small><h3>A entrevista</h3><dl><div><dt>Recrutador</dt><dd>“Me conta como foi sua trajetória até aqui.”</dd></div><div><dt>Candidato</dt><dd>Fala 90 segundos, detalhado, à vontade.</dd></div><div><dt>Recrutador</dt><dd>“E por que você saiu da última empresa?”</dd></div><div><dt>Candidato</dt><dd>“Ah... questões de alinhamento. Coisas que acontecem.”</dd></div></dl><button class="btn kra" id="tarja" type="button" aria-controls="leitura" hidden>Desclassificar leitura</button><div class="lei" id="leitura" aria-live="polite"><h4>Leitura</h4><p><span>A linha de base era alta em detalhe e fluência. Houve queda abrupta de detalhe e fluidez exatamente no tema sensível. Não conclua que houve demissão por justa causa — conclua que esse é o ponto a investigar com perguntas abertas.</span></p></div><a class="btn fan" data-p="scan" href="https://pay.cakto.com.br/34xqhg3_947319">Abrir os 8 arquivos, R$&nbsp;27</a></article>
- <aside class="cit" data-m="b"><blockquote>Este não é um documento que se lê. É um processo que se abre.</blockquote><cite data-m="t" data-x="40" data-y="-16">O Dossiê</cite><p>Folha de rosto do Protocolo Anti-Automático</p></aside></div></section>
+      <!-- amostra: o texto real da primeira ficha do Protocolo e do primeiro caso do Scanner -->
+<section class="amostra" id="amostra" aria-labelledby="amostra-titulo">
+  <div class="amostra__abre" data-revela-grupo>
+    <h2 class="prata linhas" id="amostra-titulo"><span class="linha"><span data-revela>Abra antes</span></span><span class="linha"><span data-revela>de comprar</span></span></h2>
+    <p class="linhas"><span class="linha"><span data-revela>A primeira ficha e o primeiro caso,</span></span><span class="linha"><span data-revela>com o texto que está nos arquivos.</span></span></p>
+  </div>
+  <div class="amostra__par">
+    <article class="folha cor-paa">
+      <p class="folha__no">Registro operacional nº 01</p><h3>A máquina</h3>
+      <blockquote>“O sujeito não está no controle. A máquina está.”</blockquote>
+      <ul><li>Quantas ocorrências de ação por impulso, sem decisão consciente, hoje?</li><li>Qual foi o primeiro comportamento automático da manhã?</li><li>Existe horário do dia em que o automatismo é mais intenso?</li></ul>
+      <p><b>Ordem de campo:</b> observar, sem julgamento, todo comportamento automático ao longo do dia. Ao final, registrar os três mais recorrentes.</p>
+      <label for="obs">Qual foi o automatismo mais recorrente hoje — e o que o ativou?</label>
+      <textarea id="obs" rows="3" placeholder="Escreva aqui" autocomplete="off" aria-describedby="obs-nota"></textarea>
+      <small id="obs-nota">O que você escrever fica só nesta tela. Nada é salvo nem enviado.</small>
+      <a class="botao botao--tinta" data-p="paa" href="https://pay.cakto.com.br/7u4fyv6_851435"><i aria-hidden="true"></i><span>Abrir as 21 fichas</span></a>
+    </article>
+    <article class="caso cor-scan">
+      <p class="folha__no">Scanner da Mentira, caso simulado 01</p><h3>A entrevista</h3>
+      <dl><div><dt>Recrutador</dt><dd>“Me conta como foi sua trajetória até aqui.”</dd></div><div><dt>Candidato</dt><dd>Fala 90 segundos, detalhado, à vontade.</dd></div><div><dt>Recrutador</dt><dd>“E por que você saiu da última empresa?”</dd></div><div><dt>Candidato</dt><dd>“Ah... questões de alinhamento. Coisas que acontecem.”</dd></div></dl>
+      <button class="botao" type="button" id="tarja" aria-expanded="false" aria-controls="leitura"><i aria-hidden="true"></i><span>Ver a leitura</span></button>
+      <div class="caso__leitura" id="leitura"><div><h4>Leitura</h4><p>A linha de base era alta em detalhe e fluência. Houve queda abrupta de detalhe e fluidez exatamente no tema sensível. Não conclua que houve demissão por justa causa — conclua que esse é o ponto a investigar com perguntas abertas.</p></div></div>
+      <a class="botao botao--cheio" data-p="scan" href="https://pay.cakto.com.br/34xqhg3_947319"><i aria-hidden="true"></i><span>Abrir os 8 arquivos</span></a>
+    </article>
+  </div>
+</section>
 
-<section class="sec" id="protocolo" data-s><p class="ind" data-m="t"><b>03</b> / Protocolo Anti-Automático</p><h2 data-m="b" data-x="50" data-y="0">21 dias.<br>Uma ficha por dia.</h2>
- <div class="duas"><div class="san" data-m="b"><details open name="fase"><summary><b>Dias 1–7</b>Consciência</summary><p>Observar e mapear o padrão, sem intervir ainda. Você não muda o que não viu.</p></details><details name="fase"><summary><b>Dias 8–14</b>Controle</summary><p>Intervir no gatilho e montar três procedimentos: Interrupção, Foco e Decisão.</p></details><details name="fase"><summary><b>Dias 15–21</b>Identidade e Poder</summary><p>Montar os procedimentos de Reinício e Recuperação, para voltar depois de uma quebra.</p></details></div>
- <div class="mar"><h3 data-m="t">Dentro do PDF</h3><ul><li data-m="b"><b>21</b>fichas, uma por dia</li><li data-m="b" data-d><b>5</b>procedimentos escritos por você</li><li data-m="b" data-d><b>4</b>medições do Índice de Automatismo</li><li data-m="b" data-d><b>70</b>páginas em A4</li></ul><a class="btn pap" data-p="paa" data-m="b" href="https://pay.cakto.com.br/7u4fyv6_851435">Abrir o protocolo, R$&nbsp;27</a><p class="fee">Pagamento único · 7 dias para desistir · taxa de R$&nbsp;0,99 no checkout</p></div></div></section>
+      <!-- 21 dias: as fases do Protocolo num trilho que anda de lado com a rolagem vertical -->
+<section class="processo cor-paa" id="protocolo" aria-label="Os 21 dias do Protocolo" data-trilho>
+  <div class="processo__palco"><div class="processo__trilho" data-trilho-faixa>
+    <div class="processo__abre" data-revela-grupo><h2 class="linhas"><span class="linha"><span data-revela>21 dias.</span></span><span class="linha"><span data-revela>Uma ficha</span></span><span class="linha"><span data-revela>por dia.</span></span></h2><p class="linhas"><span class="linha"><span data-revela>Protocolo</span></span><span class="linha"><span data-revela>Anti-Automático</span></span></p></div>
+    <figure class="passo"><div class="passo__foto"><img src="./img/fase-1.webp" alt="Sete fichas do Protocolo, da 01 à 07" width="800" height="1200" loading="lazy" decoding="async" /></div><figcaption><b>Consciência</b><em>Dias 1–7</em><span>Observar e mapear o padrão, sem intervir ainda. Você não muda o que não viu.</span></figcaption></figure><figure class="passo"><div class="passo__foto"><img src="./img/fase-2.webp" alt="Sete fichas do Protocolo, com a 14 no topo" width="800" height="1200" loading="lazy" decoding="async" /></div><figcaption><b>Controle</b><em>Dias 8–14</em><span>Intervir no gatilho e montar três procedimentos: Interrupção, Foco e Decisão.</span></figcaption></figure><figure class="passo"><div class="passo__foto"><img src="./img/fase-3.webp" alt="Sete fichas do Protocolo em leque, da 15 à 21" width="800" height="1200" loading="lazy" decoding="async" /></div><figcaption><b>Identidade e Poder</b><em>Dias 15–21</em><span>Montar os procedimentos de Reinício e Recuperação, para voltar depois de uma quebra.</span></figcaption></figure><figure class="passo"><div class="passo__foto"><img src="./img/fase-4.webp" alt="O Protocolo Anti-Automático com a capa entreaberta" width="800" height="1200" loading="lazy" decoding="async" /></div><figcaption><b>O arquivo</b><em>70 páginas em PDF</em><span>21 fichas, 5 procedimentos escritos por você e 4 medições do Índice de Automatismo.</span></figcaption></figure>
+    <div class="processo__fecha"><p class="sabor__preco">R$&nbsp;27</p><p>Pagamento único, com 7 dias para desistir. Taxa de R$&nbsp;0,99 no checkout.</p><a class="botao botao--cheio" data-p="paa" href="https://pay.cakto.com.br/7u4fyv6_851435"><i aria-hidden="true"></i><span>Abrir o protocolo</span></a></div>
+  </div></div>
+</section>
 
-<section class="sec" id="duvidas" data-s><p class="ind" data-m="t"><b>04</b> / Antes de comprar</p><h2 data-m="b">O que falta<br>saber.</h2>
- <div class="duas"><div class="san fq" data-m="b"><details open><summary>Como recebo o arquivo?</summary><p>O pagamento é processado pela Cakto. Depois da confirmação, o acesso chega no e-mail que você informou na compra. Confira o endereço antes de finalizar.</p></details><details><summary>O valor final é o mesmo da página?</summary><p>A Cakto soma uma taxa de serviço de R$&nbsp;0,99 no checkout. Um arquivo de R$&nbsp;27, por exemplo, fica em R$&nbsp;27,99. O total aparece antes de você pagar.</p></details><details><summary>Posso comprar só as 10 Leis?</summary><p>Pode, mas elas foram escritas para acompanhar o Protocolo Anti-Automático. Se você ainda não tem o protocolo, comece por ele.</p></details><details><summary>É assinatura?</summary><p>Não. Cada arquivo tem pagamento único. Você compra só o que quiser abrir.</p></details><details><summary>E se não servir para mim?</summary><p>Você tem 7 dias para desistir e pedir o valor de volta. É o prazo que o Código de Defesa do Consumidor (art. 49) prevê para compras feitas pela internet.</p></details><details><summary>Dá para ter certeza de que alguém está mentindo?</summary><p>Não. Nenhum sinal isolado prova uma mentira. Use a leitura para perguntar melhor e conferir fatos, nunca para acusar.</p></details><details><summary>Preciso ter o Muse para usar a Galeria?</summary><p>Os comandos foram escritos para o Muse, o agente de IA da Meta. Se ele ainda não aparece na sua conta, você pode adaptá-los para outro assistente que tenha memória e agendamento.</p></details><details><summary>O Protocolo substitui terapia?</summary><p>Não. É material de desenvolvimento pessoal. Não é tratamento e não substitui acompanhamento profissional.</p></details></div><div><p data-m="t" style="color:var(--mu);margin-bottom:30px">Ficou outra dúvida? Escreva para <a href="https://www.instagram.com/o_dossie_/" style="color:#fff;text-decoration:underline;text-underline-offset:4px">@o_dossie_ no Instagram</a>.</p><div class="rep" data-m="b" data-x="-34" data-y="22"><span class="ind">Esta página</span><strong>Montada peça<br>por peça.</strong><button type="button" data-re>Ver montar de novo</button></div></div></div></section>
+      <!-- indicação: a pessoa escolhe a frase que já disse e recebe o arquivo certo -->
+<section class="onde" id="indicacao" aria-labelledby="onde-titulo">
+  <figure class="onde__foto" aria-hidden="true"><img src="./img/estante.webp" alt="" width="1920" height="1080" loading="lazy" decoding="async" data-paralaxe /></figure>
+  <div class="onde__card cor-paa" data-revela-grupo data-indica>
+    <h2 id="onde-titulo" class="linhas"><span class="linha"><span data-revela>Qual abrir</span></span><span class="linha"><span data-revela>primeiro</span></span></h2>
+    <fieldset class="frases"><legend>Escolha a frase que você já disse ou pensou.</legend>
+      <label class="frase cor-paa"><input type="radio" name="frase" value="paa" checked /><i aria-hidden="true"></i><span>Eu sei o que fazer. Só não começo.</span></label><label class="frase cor-leis"><input type="radio" name="frase" value="leis" /><i aria-hidden="true"></i><span>Já estou no Protocolo e largo no meio.</span></label><label class="frase cor-scan"><input type="radio" name="frase" value="scan" /><i aria-hidden="true"></i><span>A versão dele muda toda vez.</span></label><label class="frase cor-muse"><input type="radio" name="frase" value="muse" /><i aria-hidden="true"></i><span>A IA só me dá legenda genérica.</span></label>
+    </fieldset>
+    <div class="achado" aria-live="polite">
+      <div class="achado__item cor-paa" data-achado="paa"><p><b>Protocolo Anti-Automático</b><span>21 fichas · 70 páginas em PDF</span></p><p class="achado__preco">R$&nbsp;27</p><a class="botao botao--cheio" data-p="paa" href="https://pay.cakto.com.br/7u4fyv6_851435"><i aria-hidden="true"></i><span>Abrir o protocolo</span></a></div><div class="achado__item cor-leis" data-achado="leis" hidden><p><b>10 Leis do Controle Absoluto</b><span>10 leis · complemento do Protocolo</span></p><p class="achado__preco">R$&nbsp;9,90</p><a class="botao botao--cheio" data-p="leis" href="https://pay.cakto.com.br/ifmfogq_858106"><i aria-hidden="true"></i><span>Ler as 10 leis</span></a></div><div class="achado__item cor-scan" data-achado="scan" hidden><p><b>Scanner da Mentira</b><span>8 arquivos · casos simulados</span></p><p class="achado__preco">R$&nbsp;27</p><a class="botao botao--cheio" data-p="scan" href="https://pay.cakto.com.br/34xqhg3_947319"><i aria-hidden="true"></i><span>Abrir o Scanner</span></a></div><div class="achado__item cor-muse" data-achado="muse" hidden><p><b>Galeria de Comandos Muse</b><span>41 comandos · 3 níveis</span></p><p class="achado__preco">R$&nbsp;27</p><a class="botao botao--cheio" data-p="muse" href="https://pay.cakto.com.br/ckboihe_1424693"><i aria-hidden="true"></i><span>Pegar os comandos</span></a></div>
+    </div>
+    <small>Pagamento único, com 7 dias para desistir. A Cakto soma R$&nbsp;0,99 no checkout.</small>
+  </div>
+</section>
 
-<section class="fim" data-s><h2 data-m="b">Abra o primeiro arquivo.</h2><p data-m="t">De R$&nbsp;9,90 a R$&nbsp;27, sem mensalidade e com 7 dias para desistir da compra. Taxa de R$&nbsp;0,99 no checkout.</p><div class="ac" data-m="b"><a class="btn" data-p="paa" href="https://pay.cakto.com.br/7u4fyv6_851435">Abrir o protocolo, R$&nbsp;27</a><a class="btn fan" href="#indicacao">Descobrir qual abrir</a></div></section>
-</main>
-<footer><span>© 2026 O Dossiê</span><a href="#arquivos">Arquivos</a><a href="#duvidas">Dúvidas</a><a href="https://www.instagram.com/o_dossie_/">Instagram @o_dossie_</a><a href="#topo">Voltar ao topo</a></footer>
-<div class="barra" role="region" aria-label="Compra e montagem da página"><span class="av" aria-hidden="true"><i style="background:var(--papel)"></i><i style="background:var(--ouro)"></i><i style="background:var(--kraft)"></i><i style="background:var(--verm)"></i></span><span class="so" id="est">Página pronta</span><progress class="so" id="pg" max="1" value="1" aria-label="Montagem da página"></progress><button class="so" type="button" id="tour">Tour</button><button class="so" type="button" id="vel" aria-label="Velocidade da montagem: 1 vez">1×</button><button class="so" type="button" data-re>Montar de novo</button><span class="sm">Protocolo, R$&nbsp;27</span><span class="bb"><a class="btn pap" data-p="paa" href="https://pay.cakto.com.br/7u4fyv6_851435"><span class="so">Protocolo, R$&nbsp;27</span><span class="sm">Comprar</span></a></span></div>
-<svg id="sim" aria-hidden="true"><use href="#mk"/></svg><div id="pal" aria-hidden="true"></div>
+      <section class="duvidas" id="duvidas" aria-labelledby="duvidas-titulo">
+  <div data-revela-grupo><h2 class="prata linhas" id="duvidas-titulo"><span class="linha"><span data-revela>O que falta</span></span><span class="linha"><span data-revela>saber</span></span></h2></div>
+  <div class="duvidas__lista"><details open><summary><span>Como recebo o arquivo?</span><i aria-hidden="true"></i></summary><p>O pagamento é processado pela Cakto. Depois da confirmação, o acesso chega no e-mail que você informou na compra. Confira o endereço antes de finalizar.</p></details><details><summary><span>O valor final é o mesmo da página?</span><i aria-hidden="true"></i></summary><p>A Cakto soma uma taxa de serviço de R$&nbsp;0,99 no checkout. Um arquivo de R$&nbsp;27, por exemplo, fica em R$&nbsp;27,99. O total aparece antes de você pagar.</p></details><details><summary><span>Posso comprar só as 10 Leis?</span><i aria-hidden="true"></i></summary><p>Pode, mas elas foram escritas para acompanhar o Protocolo Anti-Automático. Se você ainda não tem o protocolo, comece por ele.</p></details><details><summary><span>É assinatura?</span><i aria-hidden="true"></i></summary><p>Não. Cada arquivo tem pagamento único. Você compra só o que quiser abrir.</p></details><details><summary><span>E se não servir para mim?</span><i aria-hidden="true"></i></summary><p>Você tem 7 dias para desistir e pedir o valor de volta. É o prazo que o Código de Defesa do Consumidor (art. 49) prevê para compras feitas pela internet.</p></details><details><summary><span>Dá para ter certeza de que alguém está mentindo?</span><i aria-hidden="true"></i></summary><p>Não. Nenhum sinal isolado prova uma mentira. Use a leitura para perguntar melhor e conferir fatos, nunca para acusar.</p></details><details><summary><span>Preciso ter o Muse para usar a Galeria?</span><i aria-hidden="true"></i></summary><p>Os comandos foram escritos para o Muse, o agente de IA da Meta. Se ele ainda não aparece na sua conta, você pode adaptá-los para outro assistente que tenha memória e agendamento.</p></details><details><summary><span>O Protocolo substitui terapia?</span><i aria-hidden="true"></i></summary><p>Não. É material de desenvolvimento pessoal. Não é tratamento e não substitui acompanhamento profissional.</p></details>
+  <p class="duvidas__contato">Ficou outra dúvida? Escreva para <a href="https://www.instagram.com/o_dossie_/" target="_blank" rel="noopener">@o_dossie_ no Instagram</a>.</p></div>
+</section>
+
+    </main>
+    <footer class="rodape" data-revela-grupo>
+  <div class="rodape__topo">
+    <nav class="rodape__links" aria-label="Rodapé"><a class="link" href="#sabores"><span>Arquivos</span></a><a class="link" href="#amostra"><span>Amostra</span></a><a class="link" href="#protocolo"><span>21 dias</span></a><a class="link" href="#duvidas"><span>Dúvidas</span></a></nav>
+    <div class="rodape__contato"><a class="link" href="https://www.instagram.com/o_dossie_/" rel="noopener" target="_blank"><span>Instagram @o_dossie_</span></a></div>
+    <a class="botao" href="#inicio"><i aria-hidden="true"></i><span>Voltar ao topo</span></a>
+  </div>
+  <p class="rodape__aviso">Material de desenvolvimento pessoal. Não substitui acompanhamento profissional.</p>
+  <p class="rodape__legal"><span>© 2026 O Dossiê</span><span>Compra processada pela Cakto</span></p>
+  <p class="rodape__marca" aria-hidden="true"><span data-revela-marca>Dossiê</span></p>
+</footer>
 
 <script>
 /* ============ CONFIGURAÇÃO: edite só aqui ============
@@ -139,62 +229,12 @@ const TAXA=0.99; // taxa de serviço cobrada pela Cakto no checkout
 const PIXEL='';  // ID do Pixel da Meta. Vazio = desligado.
 </script>
 <script>
-{ // compra: roda primeiro e isolado do resto
+{
 if(PIXEL){!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init',PIXEL);fbq('track','PageView')}
 const utm=[...new URLSearchParams(location.search)].filter(([k])=>/^utm_|^(fbclid|gclid|ttclid)$/.test(k));
 const liga=a=>{const u=new URL(ARQ[a.dataset.p].link);utm.forEach(([c,v])=>u.searchParams.set(c,v));a.href=u};
 for(const a of document.querySelectorAll('[data-p]')){liga(a);a.addEventListener('click',()=>{const k=a.dataset.p;window.fbq&&fbq('track','InitiateCheckout',{value:ARQ[k].preco,currency:'BRL',content_name:ARQ[k].nome})})}
 }
 </script>
-<script>
-{
-const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)],calmo=matchMedia('(prefers-reduced-motion:reduce)').matches,H=document.documentElement,clamp=(v,a,b)=>Math.min(b,Math.max(a,v)),cel=()=>innerWidth<=760;
-/* título na largura da tela e volume do livro */
-const w=$('.word'),liv=$('.liv'),vol=$('.vol');const mede=()=>{const L=w.parentNode.clientWidth-2*parseFloat(getComputedStyle(w.parentNode).paddingLeft);w.style.fontSize='100px';w.style.letterSpacing='';$$('span',w).at(-1).style.marginRight='';const s=$$('span',w).reduce((a,e)=>a+e.offsetWidth,0);const f=Math.min(L/s*100,cel()?999:Math.max(170,innerHeight*(innerHeight<780?.27:.34)));w.style.fontSize=f+'px';w.style.letterSpacing=(L-s*f/100)/5.02+'px';$$('span',w).at(-1).style.marginRight=-(L-s*f/100)/5.02+'px';vol.style.setProperty('--w2',liv.offsetWidth/2+'px')};
-mede();document.fonts.ready.then(()=>document.fonts.load('100px Anton')).then(mede).catch(()=>{});let lw=innerWidth;addEventListener('resize',()=>{if(innerWidth!==lw){lw=innerWidth;mede()}});
-if(!calmo){const gira=(x,y)=>{vol.style.setProperty('--ry',-24+x*13+'deg');vol.style.setProperty('--rx',3-y*7+'deg')};vol.style.transition='transform .6s cubic-bezier(.16,1,.3,1)';$('.hero').addEventListener('pointermove',e=>e.pointerType==='mouse'&&gira(e.clientX/innerWidth*2-1,e.clientY/innerHeight*2-1),{passive:true});addEventListener('scroll',()=>{const p=scrollY/innerHeight;if(p<1.1)gira(p*1.7,0)},{passive:true})}
-/* frases → arquivo */
-const abas=$$('.abas button'),cards=$$('.card');abas.forEach(b=>b.addEventListener('click',()=>{tocou.add('abas');escolhe(b,true)}));const tocou=new Set;
-function escolhe(b,rola){const k=b.dataset.k;abas.forEach(x=>x.setAttribute('aria-pressed',x===b));cards.forEach(c=>c.classList.toggle('off',!!k&&c.id!=='a-'+k));if(rola&&cel()){const c=k?$('#a-'+k):cards[0],p=c.parentNode;p.scrollTo({left:c.offsetLeft-p.offsetLeft-parseFloat(getComputedStyle(p).paddingLeft),behavior:calmo?'auto':'smooth'})}}
-$('#pausa').onclick=e=>{const v=$('.faixa').classList.toggle('par');e.currentTarget.setAttribute('aria-pressed',v);e.currentTarget.setAttribute('aria-label',v?'Retomar a faixa':'Pausar a faixa');e.currentTarget.textContent=v?'▶':'❚❚'};
-const cmp=$('.cmp'),rg=$('input',cmp),pos=v=>{cmp.style.setProperty('--x',v+'%')};rg.addEventListener('input',()=>{tocou.add('cmp');pos(rg.value)});
-const tj=$('#tarja'),lt=$('#leitura');lt.children[1].setAttribute('aria-hidden','true');tj.hidden=false;tj.onclick=()=>{lt.classList.add('aberta');lt.children[1].removeAttribute('aria-hidden');lt.tabIndex=-1;lt.style.outline='none';lt.focus({preventScroll:true});tj.hidden=true};
-document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;const d=$(a.getAttribute('href'));if(!d)return;e.preventDefault();d.scrollIntoView({behavior:calmo?'auto':'smooth'});if(d.id!=='topo'){d.tabIndex=-1;d.style.outline='none';d.focus({preventScroll:true})}});
-const sio=new IntersectionObserver(es=>es.forEach(e=>{const a=$(`.nav nav a[href="#${e.target.id}"]`);e.isIntersecting?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current')}),{rootMargin:'-50% 0px -50% 0px'});['arquivos','amostra','protocolo','duvidas'].forEach(i=>sio.observe($('#'+i)));
-
-/* ====== MONTAGEM: cursores desenham a caixa de cada bloco e aplicam o conteúdo ====== */
-const pal=$('#pal'),todos=$$('[data-m]'),secs=$$('[data-s]'),est=$('#est'),pg=$('#pg');let vel=1,pressa=1,ger=0,usados=0,t0=0,cur=[],fila=[],feitos=0;
-const CORES=[['Protocolo','#e2dbca'],['10 Leis','#d8a034'],['Scanner','#c2a06a'],['Muse','#ff5a4f']],esp=ms=>new Promise(r=>setTimeout(r,ms/(vel*pressa)));
-const tween=(ms,fn,g)=>new Promise(r=>{let p=0,u=performance.now();(function f(n){if(g!==ger)return r();p=Math.min(1,p+(n-u)/ms*vel*pressa);u=n;fn(1-(1-p)**3);p<1?requestAnimationFrame(f):r()})(u)});
-const conta=()=>{feitos=todos.filter(e=>e.classList.contains('ok')).length;pg.value=H.classList.contains('mon')?feitos/todos.length:1;est.textContent=H.classList.contains('mon')&&feitos<todos.length?`Montando: ${feitos} de ${todos.length} blocos`:'Página montada'};
-const fecha=(e,seco)=>{if(seco)e.classList.add('fx');e.classList.add('ok');e.style.translate=''},tudo=()=>{ger++;fila=[];todos.forEach(e=>fecha(e,true));H.classList.remove('mon','abre');cur.forEach(c=>c.el.remove());cur=[];pal.textContent='';conta()};
-const cria=i=>{const [n,k]=CORES[i%4],el=document.createElement('div');el.className='cur';el.innerHTML=`<svg viewBox="0 0 20 22"><path d="M2 1l16 9-7 2-4 8z" fill="${k}" stroke="#0b0909" stroke-width="1.5" stroke-linejoin="round"/></svg>${i<4||!cel()&&i<8?`<span style="background:${k}">${n}</span>`:''}`;pal.append(el);const c={el,x:0,y:0,occ:false};c.vai=(x,y)=>{c.x=x;c.y=y;el.style.transform=`translate3d(${x}px,${y}px,0)`};const l=i%2,yy=scrollY+innerHeight*(.1+.8*((i*37)%100)/100);c.vai(l?innerWidth-24:-10,yy);return c};
-const anda=(c,x,y,ms,g)=>{const a=c.x,b=c.y,d=Math.hypot(x-a,y-b),k=(x>a?1:-1)*Math.min(60,d*.12),X=innerWidth-22;return tween(clamp(d*.55,140,ms),t=>{const s=Math.sin(t*Math.PI)*k;c.vai(clamp(a+(x-a)*t,-8,X),b+(y-b)*t+s)},g)};
-const dentro=e=>{const r=e.getBoundingClientRect();return r.bottom>0&&r.top<innerHeight*1.15&&r.right>0&&r.left<innerWidth&&r.width};
-async function monta(c,e,g){
- if(e.classList.contains('ok'))return;if(!dentro(e)){fecha(e,true);return}
- const r=e.getBoundingClientRect(),dx=cel()?0:+e.dataset.x||0,dy=cel()?0:+e.dataset.y||0,x=r.left+dx,y=r.top+scrollY+dy,W=Math.min(r.width,innerWidth-r.left-2),A=r.height;
- await anda(c,x,y,380,g);if(g!==ger||e.classList.contains('ok'))return;
- const b=document.createElement('div');b.className='cx';b.innerHTML='<b></b>';pal.append(b);b.style.transform=`translate(${x}px,${y}px)`;
- await tween(e.dataset.d!==undefined?170:290,t=>{const a=W*t,h=A*t;b.style.width=a+'px';b.style.height=h+'px';b.firstChild.textContent=Math.round(a)+' × '+Math.round(h);c.vai(Math.min(x+a,innerWidth-22),y+h)},g);
- if(g!==ger){b.remove();return}if(dx||dy)e.style.translate=dx+'px '+dy+'px';fecha(e);conta();
- if(dx||dy){await esp(180);const gu=document.createElement('div');gu.className='gu';pal.append(gu);gu.style.cssText=`left:${r.left}px;top:${y-dy-30}px;width:1px;height:${A+60}px`;const cx=c.x,cy=c.y;await tween(420,t=>{const k=1-t;e.style.translate=dx*k+'px '+dy*k+'px';b.style.transform=`translate(${x-dx*t}px,${y-dy*t}px)`;c.vai(cx-dx*t,cy-dy*t)},g);e.style.translate='';gu.remove()}
- else await esp(90);b.remove()}
-async function trab(c,g){if(c.occ)return;c.occ=true;c.el.style.opacity=1;let e;while(g===ger&&(e=fila.shift()))await monta(c,e,g);c.occ=false;if(g!==ger)return;conta();await esp(500);if(!c.occ&&g===ger){await anda(c,innerWidth*(.3+.4*Math.random()),scrollY+innerHeight-20,420,g);if(!c.occ)c.el.style.opacity=0}}
-const testa=async(s,g)=>{if(calmo||cel())return;await esp(900);if(g!==ger)return;if(s.id==='padrao'&&!tocou.has('cmp')){for(const[a,b]of[[50,66],[66,38],[38,50]]){await tween(520,t=>{if(!tocou.has('cmp'))pos(a+(b-a)*t)},g)}}};
-const abre=s=>{if(s.dataset.v===String(ger))return;s.dataset.v=ger;fila.push(...$$('[data-m]',s).filter(e=>!e.classList.contains('ok')));cur.forEach(c=>trab(c,ger));testa(s,ger);const g=ger;setTimeout(()=>{if(g===ger){$$('[data-m]',s).forEach(e=>{if(!e.classList.contains('ok'))fecha(e,true)});conta()}},5200)};
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&H.classList.contains('mon')&&!H.classList.contains('abre'))abre(e.target)}),{rootMargin:'0px 0px -30% 0px'});
-async function comeca(){tudo();const g=++ger;pressa=1;todos.forEach(e=>e.classList.remove('ok','fx'));H.classList.add('mon','abre');conta();est.textContent='Abrindo os arquivos';
- cur=Array.from({length:cel()?5:10},(_,i)=>cria(i));const mx=innerWidth/2,my=scrollY+innerHeight/2,R=cel()?95:150;
- await Promise.all(cur.map((c,i)=>{const a=i/cur.length*6.28;return anda(c,mx+Math.cos(a)*R,my+Math.sin(a)*R,560,g)}));await esp(220);if(g!==ger)return;H.classList.remove('abre');
- secs.forEach(s=>{io.unobserve(s);io.observe(s)})}
-/* rolou no meio: acelera e fecha o que saiu da tela */
-let sy=scrollY;addEventListener('scroll',()=>{if(!H.classList.contains('mon'))return;if(Math.abs(scrollY-sy)>40){pressa=5;clearTimeout(comeca.t);comeca.t=setTimeout(()=>pressa=1,700);sy=scrollY}todos.forEach(e=>{if(!e.classList.contains('ok')&&e.getBoundingClientRect().bottom<0)fecha(e,true)})},{passive:true});
-let tr=0;const para=()=>{if(tr){tr=0;$('#tour').textContent='Tour'}};$('#tour').onclick=async e=>{if(tr)return para();const m=tr=Date.now();e.currentTarget.textContent='Parar tour';for(const s of secs){if(tr!==m)return;s.scrollIntoView({behavior:calmo?'auto':'smooth'});await new Promise(r=>setTimeout(r,3600/vel))}para()};for(const n of['wheel','touchstart','keydown'])addEventListener(n,para,{passive:true});
-$('#vel').onclick=e=>{vel=vel===1?2:vel===2?4:1;e.currentTarget.textContent=vel+'×';e.currentTarget.setAttribute('aria-label',`Velocidade da montagem: ${vel} ${vel>1?'vezes':'vez'}`)};
-$$('[data-re]').forEach(b=>b.onclick=()=>{if(calmo)return;scrollTo({top:0,behavior:'instant'});sy=0;comeca()});
-conta();if(H.classList.contains('mon')){try{sessionStorage.setItem('od_montou','1')}catch(e){}if(location.hash&&location.hash!=='#topo')tudo();else comeca().catch(tudo)}
-}
-</script>
-</body>
+  </body>
 </html>
