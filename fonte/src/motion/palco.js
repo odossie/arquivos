@@ -1,31 +1,20 @@
-// Palco: o hero fica preso na tela (sticky) enquanto a rolagem passa o clipe 2 quadro a quadro, nos dois sentidos:
-// as outras duas latas nascem da água ao lado da primeira e param em linha. Nada trava a página.
-//
-// - Só o filme segue a rolagem (Lenis suaviza). Os textos trocam por marcos, por tempo (motion/entrada.js):
-//   no começo as palavras voltam para trás da lata; no último quadro a UI dos sabores sobe.
-// - O 1º quadro do clipe casa com o último da intro (arquivos/fonte/sabores.sh): o filme entra por cima dela numa fusão curta,
-//   presa à rolagem, e a intro some por baixo quando ele está inteiro.
-// - No celular o clipe é o recorte quadrado; ele encolhe junto com o recuo da câmera até as três latas caberem.
-// - Movimento reduzido: sem quadros, o quadro das três latas entra num fade.
-import { entraHero, saiHero, entraSabores, saiSabores } from './entrada.js';
+// Palco: a sequência do topo toca sozinha ao abrir. A intro (folhas → Protocolo) para no hero; o título fica o tempo de
+// ler, volta para trás do arquivo, e o filme faz nascer os outros três. A página rola livre o tempo todo.
+// - O 1º quadro do filme casa com o último da intro: ele entra por cima numa fusão curta.
+// - Movimento reduzido: sem quadros, os quatro arquivos entram num fade.
+// - Link direto para uma seção: o palco já nasce no último quadro.
+import { saiHero, entraSabores } from './entrada.js';
 import { filme } from './filme.js';
-import { lenis, rolagem } from './rolagem.js';
+import { lenis } from './rolagem.js';
 
-// marcos, em telas de rolagem desde o topo do palco
-const SAI = 0.06;      // as palavras voltam para trás da lata
-const COMEÇA = 0.12;   // o filme começa a entrar por cima da intro…
-const FUNDIDO = 0.2;   // …e está inteiro
-const FIM = 2.1;       // último quadro: as três latas
-const TELAS = 2.7;     // as três latas paradas com a UI até o palco subir
-// rolando rápido, o filme não atropela os textos: ele segue a rolagem amortecido e leva no mínimo 2,2 s do 1º ao último
-// quadro (a saída das palavras, de 0,45 s, termina antes de as gotas chegarem onde elas estavam)
-const VMAX = 1 / 2.2;  // fração do filme por segundo, no máximo
-const SEGUE = 9;       // quão colado o filme anda na rolagem (maior = mais colado)
-const ESPERA = 0.4;    // s: o filme espera as palavras voltarem para trás da lata antes de sair do 1º quadro
+const LEITURA = 3600;  // ms do título na tela (a entrada dele leva 1,7 s)
+const LIMITE = 9000;   // ms: em rede lenta, o filme não espera mais do que isso
+const SAEM = 0.45;     // s: as palavras voltam para trás do arquivo antes de o filme andar
+const DURA = 3.8;      // s: do 1º quadro aos quatro arquivos
 const limita = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
 const suave = (a, b, x) => { const t = limita((x - a) / (b - a)); return t * t * (3 - 2 * t); };
 
-export function palco({ reduzido }) {
+export function palco({ reduzido, direto }) {
   const seção = document.querySelector('[data-palco]');
   const hero = seção.querySelector('[data-hero]');
   const tela = hero.querySelector('[data-sabores-tela]');
@@ -36,65 +25,59 @@ export function palco({ reduzido }) {
   const véus = [...hero.querySelectorAll('[data-veu]')];
   const emPé = matchMedia('(max-aspect-ratio: 4/5)').matches;
   const sufixo = emPé ? '-celular' : '';
-  seção.style.setProperty('--telas', TELAS);
 
   const f = reduzido ? null : filme({ canvas: tela, base: `./frames/arquivos${sufixo}`, total: emPé ? 60 : 120 });
-  let temQuadro = false;
-  f?.primeiro.then(() => { temQuadro = true; });
   if (reduzido) quadro.src = `./img/arquivos${sufixo}.jpg`;
   // no celular, o quadrado encolhe até caber na largura com 6 px de folga de cada lado
   const sFim = () => (emPé ? 1 : Math.min(1, (innerWidth - 32) / (largo.offsetWidth * 0.76)));
   hero.style.setProperty('--s', sFim());
 
-  let topo = 0, alto = innerHeight;
-  const mede = () => { topo = seção.getBoundingClientRect().top + scrollY; alto = hero.offsetHeight; hero.style.setProperty('--s', sFim()); };
-  mede();
-  addEventListener('resize', mede, { passive: true });
+  addEventListener('resize', () => { hero.style.setProperty('--s', sFim()); if (acabou && !emPé) hero.style.setProperty('--s-video', sFim()); }, { passive: true });
 
-  // ---------- marcos (o fim é pelo filme, não pela rolagem: a UI só sobe quando ele chegou ao último quadro) ----------
+  // ---------- a sequência, por tempo ----------
   let estado = 'hero';  // hero | filme | sabores
-  let saiuEm = -1e9;    // quando as palavras começaram a sair
-  function marca(y, p) {
-    const novo = y < SAI ? 'hero' : p >= 0.985 ? 'sabores' : 'filme';
+  function vai(novo) {
     if (novo === estado) return;
     const antes = estado;
     estado = novo;
     hero.dataset.estado = novo;
-    if (antes === 'hero') saiuEm = performance.now();
-    if (antes === 'sabores') { solta(); saiSabores({ reduzido }); }
     if (antes === 'hero') saiHero({ reduzido });
-    if (novo === 'hero') entraHero({ reduzido });
     if (novo === 'sabores') entraSabores({ reduzido });
   }
-
-  // ---------- a cada quadro de rolagem ----------
-  let t = 0, antes = performance.now();
-  function desenha() {
-    const agora = performance.now();
-    const dt = Math.min(0.05, (agora - antes) / 1000);
-    antes = agora;
-    const y = (scrollY - topo) / alto;
-    let alvo = limita((y - COMEÇA) / (FIM - COMEÇA));
-    // rolando rápido, a rolagem já passou do começo enquanto as palavras saem: o filme segura o 1º quadro até lá
-    if (!reduzido && t === 0 && (agora - saiuEm) / 1000 < ESPERA) alvo = 0;
-    if (reduzido) t = alvo;
-    else {
-      const passo = (alvo - t) * (1 - Math.exp(-SEGUE * dt)), teto = VMAX * dt;
-      t += Math.max(-teto, Math.min(teto, passo));
-      if (Math.abs(alvo - t) < 0.0005) t = alvo;
-    }
-    const p = t;
-    // fusão presa à rolagem: o filme cobre a intro entre COMEÇA e FUNDIDO (só depois que o 1º quadro chegou)
-    const cobre = (reduzido || temQuadro) ? limita((y - COMEÇA) / (FUNDIDO - COMEÇA)) : 0;
+  function pinta(cobre, p) {
     if (f) { tela.style.opacity = cobre; f.mostra(Math.round(p * (f.total - 1))); }
     else quadro.style.opacity = cobre;
     hero.classList.toggle('em-sabores', cobre >= 1);
     if (!emPé) hero.style.setProperty('--s-video', reduzido ? sFim() : 1 + (sFim() - 1) * suave(0, 0.5, p));
-    marca(y, p);
-    return t !== alvo || (agora - saiuEm) / 1000 < ESPERA; // continua pedindo quadro enquanto o filme não alcançou a rolagem
   }
-  rolagem(desenha);
-  f?.primeiro.then(desenha);
+  let rodando = false, acabou = false;
+  function termina() { acabou = true; pinta(1, 1); vai('sabores'); }
+  function toca() {
+    if (rodando || acabou) return;
+    rodando = true;
+    vai('filme');
+    let s = 0, antes = performance.now();  // s: tempo da cena; com a aba escondida ou o navegador engasgado, ela espera
+    const passo = agora => {
+      if (acabou) return;
+      s += Math.min(0.05, (agora - antes) / 1000);
+      antes = agora;
+      const p = reduzido ? 1 : limita((s - SAEM) / DURA);
+      pinta(reduzido ? limita(s / 0.6) : limita((s - 0.1) / 0.25), p);
+      if (s >= SAEM + (reduzido ? 0.4 : DURA)) termina();
+      else requestAnimationFrame(passo);
+    };
+    requestAnimationFrame(passo);
+  }
+  const espera = ms => new Promise(ok => setTimeout(ok, ms));
+  if (direto) (f ? f.primeiro : Promise.resolve()).then(termina);
+  else (async () => {
+    // o título fica na tela o bastante para ler; o filme começa com os quadros já baixados (ou depois de LIMITE)
+    await Promise.all([espera(LEITURA), f ? Promise.race([f.pronto, espera(LIMITE)]) : null]);
+    // o botão do título não some debaixo do mouse nem do foco do teclado
+    const cta = hero.querySelector('[data-entra="botao"]');
+    while (!acabou && cta.matches(':hover, :focus-visible')) await espera(250);
+    toca();
+  })();
 
   // ---------- foco numa lata: as outras escurecem, o nome acende ----------
   function foca(sabor) {
@@ -103,7 +86,6 @@ export function palco({ reduzido }) {
     latas.forEach(l => l.classList.toggle('is-foco', l.dataset.sabor === sabor));
     véus.forEach(v => v.classList.toggle('is-apagada', !!sabor && v.dataset.veu !== sabor));
   }
-  const solta = () => foca(null);
   latas.forEach(l => {
     const s = l.dataset.sabor;
     l.addEventListener('pointerenter', e => e.pointerType === 'mouse' && foca(s));
@@ -112,13 +94,13 @@ export function palco({ reduzido }) {
     l.addEventListener('blur', () => foca(null));
   });
 
-  // ---------- links: "sabores" rola até as três latas (o filme passa no caminho), a marca volta ao topo ----------
+  // ---------- links: "arquivos" sobe até os quatro (e adianta o filme, se ainda não chegou), a marca volta ao topo ----------
   document.addEventListener('click', e => {
     const a = e.target.closest('a[href="#sabores"], a[href="#inicio"]');
     if (!a) return;
     e.preventDefault();
-    const px = a.getAttribute('href') === '#sabores' ? topo + FIM * alto + 2 : 0;
-    if (lenis) lenis.scrollTo(px, { duration: 2.4 });
-    else scrollTo({ top: px, behavior: 'instant' });
+    if (a.getAttribute('href') === '#sabores') termina();
+    if (lenis) lenis.scrollTo(0, { duration: 1.6 });
+    else scrollTo({ top: 0, behavior: 'instant' });
   });
 }

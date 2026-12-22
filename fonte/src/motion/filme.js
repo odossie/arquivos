@@ -5,8 +5,8 @@
 //   f.mostra(i)   // desenha o quadro i (ou o mais próximo já carregado)
 export function filme({ canvas, base, total, simultâneos = 6 }) {
   const ctx = canvas.getContext('2d', { alpha: false });
-  const api = { total: 0, primeiro: null, mostra, mede };
-  let imgs = [], pedido = 0, desenhado = -1;
+  const api = { pronto: null, total: 0, primeiro: null, mostra, mede };
+  let lote = null, imgs = [], pedido = 0, desenhado = -1;
 
   function maisPerto(i) {
     for (let d = 0; d < api.total; d++) {
@@ -59,7 +59,7 @@ export function filme({ canvas, base, total, simultâneos = 6 }) {
     if (m.count > 1) { ordem.push(m.count - 1); visto.add(m.count - 1); }
     for (let passo = 16; passo >= 1; passo /= 2)
       for (let i = 0; i < m.count; i += passo) if (!visto.has(i)) { visto.add(i); ordem.push(i); }
-    Promise.all(Array.from({ length: simultâneos }, async () => {
+    lote = Promise.all(Array.from({ length: simultâneos }, async () => {
       for (let i; (i = ordem.shift()) !== undefined; ) {
         await carrega(url(i), i);
         // chegou um quadro mais perto do que está na tela: redesenha
@@ -67,6 +67,8 @@ export function filme({ canvas, base, total, simultâneos = 6 }) {
       }
     }));
   })();
+  const quadros = api.primeiro.then(() => lote);
+  api.pronto = quadros;
 
   return api;
 }

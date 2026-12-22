@@ -16,11 +16,12 @@ const atrás = () => {
 };
 
 // primeira entrada, quando a intro para: o hero e o menu
-export function entrada({ reduzido }) {
-  const tl = entraHero({ reduzido });
+// Num link direto para uma seção (direto), o título não entra: o palco já nasce nos quatro arquivos.
+let noHero = null;
+export function entrada({ reduzido, direto }) {
+  if (!direto) noHero = entraHero({ reduzido });
   if (reduzido) gsap.to('.nav', { opacity: 1, duration: 0.6, ease: 'power1.out' });
-  else tl.fromTo('.nav', { opacity: 0, y: -14, filter: 'blur(8px)' }, { opacity: 1, y: 0, filter: 'blur(0px)', duration: 1.2, clearProps: 'filter' }, 0.35);
-  return tl;
+  else gsap.fromTo('.nav', { opacity: 0, y: -14, filter: 'blur(8px)' }, { opacity: 1, y: 0, filter: 'blur(0px)', duration: 1.2, ease: 'expo.out', delay: direto ? 0 : 0.35, clearProps: 'filter' });
 }
 
 export function entraHero({ reduzido }) {
@@ -44,6 +45,7 @@ export function entraHero({ reduzido }) {
 }
 
 export function saiHero({ reduzido }) {
+  noHero?.kill(); // a saída pode chegar com a entrada ainda andando (clique em "Arquivos")
   const tl = gsap.timeline({ defaults: { ease: 'power3.in', overwrite: 'auto' } });
   const alvos = ['[data-entra="titulo"]', '[data-entra="fio"]', '[data-entra="linha"]', '[data-entra="botao"]'];
   if (reduzido) return tl.to(alvos, { opacity: 0, duration: 0.4, ease: 'power1.out' });

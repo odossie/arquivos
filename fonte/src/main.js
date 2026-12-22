@@ -19,7 +19,7 @@ import { trilho } from './motion/trilho.js';
 
 const reduzido = matchMedia('(prefers-reduced-motion: reduce)').matches;
 history.scrollRestoration = 'manual';
-const alvo = location.hash.length > 1 && !['#inicio', '#sabores'].includes(location.hash) ? document.getElementById(location.hash.slice(1)) : null;
+const alvo = location.hash.length > 1 && location.hash !== '#inicio' ? document.getElementById(location.hash.slice(1)) : null;
 scrollTo(0, 0);
 
 nav();
@@ -34,8 +34,8 @@ intro({
   aoParar: async () => {
     await fonte;
     titulo();
-    entrada({ reduzido });
-    palco({ reduzido });
+    entrada({ reduzido, direto: !!alvo });
+    palco({ reduzido, direto: !!alvo });
     if (alvo) requestAnimationFrame(() => {
       const y = alvo.getBoundingClientRect().top + scrollY;
       if (lenis) lenis.scrollTo(y, { immediate: true, force: true }); else scrollTo(0, y);

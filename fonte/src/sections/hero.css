@@ -15,7 +15,7 @@
   background: var(--preto);
 }
 /* a seção alta: o hero fica preso enquanto a rolagem passa o clipe 2 (--telas vem de motion/palco.js) */
-.palco { position: relative; height: calc(max(100svh, 600px) * (var(--telas, 3.4) + 1)); background: var(--preto); }
+.palco { position: relative; height: calc(max(100svh, 600px) * 1); background: var(--preto); }
 
 /* ---------- o filme ---------- */
 .hero__filme {
@@ -242,7 +242,7 @@ html.js [data-entra] { opacity: 0; }
     height: 100svh;
     min-height: 560px;
   }
-  .palco { height: calc(100svh * (var(--telas, 3.4) + 1)); }
+  .palco { height: calc(100svh * 1); }
   /* o vídeo do celular é o recorte 720 × 1080 do meio do original (x 600–1320) */
   .hero__filme {
     top: calc(var(--centro) - var(--k) * 508);
